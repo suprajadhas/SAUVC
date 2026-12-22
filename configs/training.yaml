@@ -1,0 +1,68 @@
+# SAUVC 2027 - Training Configuration
+# Colab-compatible PyTorch YOLO training.
+# Do not start training until dataset mapping and annotation validation are complete.
+# Source: docs/mission_requirements.md Section 8
+
+version: "1.0"
+competition: "SAUVC 2027"
+
+model:
+  architecture: "YOLOv8"  # PyTorch-based, ONNX-exportable, well-documented
+  variant: "n"            # nano - suitable for onboard AUV inference
+  pretrained: false       # Train from scratch on SAUVC dataset
+  input_size: [640, 640]
+  num_classes: 6
+
+training:
+  epochs: 100
+  batch_size: 16
+  image_size: 640
+  learning_rate: 0.01
+  optimizer: "SGD"
+  momentum: 0.937
+  weight_decay: 0.0005
+  warmup_epochs: 3
+  warmup_bias_lr: 0.1
+  box_loss_gain: 7.5
+  cls_loss_gain: 0.5
+  dfl_loss_gain: 1.5
+  patience: 50
+  close_mosaic: 10
+  seed: 42
+  deterministic: true
+
+data:
+  classes_yaml: "configs/classes.yaml"
+  preprocessing_yaml: "configs/preprocessing.yaml"
+  split_preservation: "layout_aware"  # Prevent data leakage between layouts
+  train_split: "train"
+  val_split: "val"
+  test_split: "test"
+
+output:
+  checkpoints_dir: "models/checkpoints/"
+  best_weights: "models/checkpoints/best.pt"
+  last_weights: "models/checkpoints/last.pt"
+  logs_dir: "outputs/reports/"
+  graphs_dir: "outputs/graphs/"
+  predictions_dir: "outputs/predictions/"
+  comparisons_dir: "outputs/comparisons/"
+
+evaluation:
+  metrics:
+    - loss
+    - precision
+    - recall
+    - mAP50
+    - mAP50_95
+    - confusion_matrix
+    - per_class_precision
+    - per_class_recall
+    - per_class_ap
+  iou_threshold: 0.5
+  conf_threshold: 0.25
+
+reproducibility:
+  seed: 42
+  save_training_config: true
+  save_logs: true

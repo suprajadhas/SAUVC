@@ -1,0 +1,38 @@
+# SAUVC 2027 - Target Class Configuration
+# Six target classes, maintained consistently across training, export, and inference.
+# Class IDs must NOT change between pipeline stages.
+# Source: docs/mission_requirements.md Section 4
+
+version: "1.0"
+competition: "SAUVC 2027"
+rulebook_version: "2027.4.1"
+num_classes: 6
+
+names:
+  0: red_ball
+  1: blue_ball
+  2: gate_left
+  3: gate_right
+  4: red_drum
+  5: blue_drum
+
+# Dataset-native categories (jack-www/sauvc-v1) for reference only.
+# Colours/states live in metadata, not separate category IDs.
+# No automatic mapping from native categories to target classes is permitted.
+dataset_native_categories:
+  - gate
+  - drum
+  - marker
+  - flare
+  - golf_ball
+  - pinger
+
+# Additional rulebook-relevant perception categories (separate modules, not in the six-class model)
+additional_categories:
+  - orange_flare
+  - red_flare
+  - yellow_flare
+  - blue_flare
+  - golf_ball
+  - surfacing_square
+  - qualification_gate

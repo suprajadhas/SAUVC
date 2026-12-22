@@ -1,0 +1,17 @@
+{
+  "batch_id": 1,
+  "batch_name": "batch_001",
+  "description": "First batch of remaining 4,430 images from SAUVC dataset",
+  "splits": {
+    "train": ["layout_001", "layout_002"],
+    "val": [],
+    "test": []
+  },
+  "total_layouts": 2,
+  "estimated_images": 26,
+  "source_dataset": "jack-www/sauvc-v1",
+  "split_preservation": "layout_based",
+  "created_date": "2026-12-15",
+  "status": "pending",
+  "notes": "First batch of Phase 8 scaling. Layouts 001 and 002 from train split. Pilot used layouts 000, 003, 004, 010, 013, 014."
+}

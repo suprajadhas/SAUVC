@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SAUVC 2027 - Annotation Review Tool</title>
+<style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f5; color: #333; }
+    .container { display: flex; height: 100vh; overflow: hidden; }
+    .sidebar { width: 340px; background: #fff; border-right: 1px solid #ddd; overflow-y: auto; flex-shrink: 0; }
+    .main { flex: 1; position: relative; overflow: hidden; display: flex; flex-direction: column; }
+    .header { padding: 16px; background: #2c3e50; color: #fff; }
+    .header h1 { font-size: 18px; margin-bottom: 8px; }
+    .header .subtitle { font-size: 13px; opacity: 0.8; }
+    .progress-bar { background: #ecf0f1; height: 8px; border-radius: 4px; margin-top: 10px; overflow: hidden; }
+    .progress-fill { background: #3498db; height: 100%; width: 0%; transition: width 0.3s; }
+    .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; font-size: 12px; }
+    .stat-box { background: #f8f9fa; padding: 8px; border-radius: 4px; text-align: center; border: 1px solid #dee2e6; }
+    .stat-box.saved { background: #e8f5e9; border-color: #4caf50; }
+    .stat-value { font-size: 16px; font-weight: bold; display: block; }
+    .stat-label { font-size: 10px; opacity: 0.7; }
+    .controls { padding: 16px; border-bottom: 1px solid #eee; background: #fff; }
+    .btn-group { display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
+    button { padding: 8px 12px; border: none; border-radius: 4px; cursor: pointer; font-size: 13px; font-weight: 500; transition: all 0.2s; }
+    button:hover { opacity: 0.9; }
+    button:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-prev { background: #95a5a6; color: #fff; }
+    .btn-next { background: #27ae60; color: #fff; }
+    .btn-approve { background: #2ecc71; color: #fff; }
+    .btn-reject { background: #e74c3c; color: #fff; }
+    .btn-uncertain { background: #f39c12; color: #fff; }
+    .btn-reset { background: #95a5a6; color: #fff; font-size: 11px; padding: 6px 10px; }
+    .btn-save { background: #3498db; color: #fff; font-size: 12px; padding: 8px 12px; margin-top: 8px; }
+    .btn-reload { background: #9b59b6; color: #fff; font-size: 12px; padding: 8px 12px; margin-top: 8px; }
+    .btn-export { background: #8e44ad; color: #fff; width: 100%; margin-top: 12px; padding: 12px; }
+    .annotation-list { max-height: 400px; overflow-y: auto; margin-top: 12px; }
+    .annotation-item { padding: 10px; border-bottom: 1px solid #eee; font-size: 12px; }
+    .annotation-item:last-child { border-bottom: none; }
+    .ann-class { font-weight: bold; color: #2c3e50; }
+    .ann-conf { font-size: 11px; opacity: 0.6; }
+    .ann-notes { font-size: 10px; color: #7f8c8d; margin-top: 4px; }
+    .status-badge { display: inline-block; padding: 2px 6px; border-radius: 3px; font-size: 10px; font-weight: bold; margin-left: 6px; }
+    .status-pending { background: #fdebd0; color: #b7791f; }
+    .status-approved { background: #d5f5e3; color: #27ae60; }
+    .status-rejected { background: #fadbd8; color: #e74c3c; }
+    .status-uncertain { background: #fcf3cf; color: #f39c12; }
+    .image-viewer { flex: 1; position: relative; background: #2c3e50; display: flex; align-items: center; justify-content: center; overflow: auto; }
+    .image-container { position: relative; display: inline-block; cursor: grab; }
+    .image-container:active { cursor: grabbing; }
+    .viewer-img { max-width: 100%; max-height: 100%; display: block; }
+    .annotation-overlay { position: absolute; pointer-events: none; }
+    .ann-box { position: absolute; border: 2px solid; pointer-events: all; cursor: move; z-index: 10; }
+    .ann-label { position: absolute; top: -20px; left: 0; padding: 2px 6px; border-radius: 3px; font-size: 11px; font-weight: bold; color: #fff; white-space: nowrap; pointer-events: none; }
+    .ann-handle { position: absolute; width: 8px; height: 8px; background: #fff; border: 2px solid; border-radius: 50%; cursor: resize; z-index: 20; }
+    .handle-nw { top: -4px; left: -4px; cursor: nwse-resize; }
+    .handle-ne { top: -4px; right: -4px; cursor: nesw-resize; }
+    .handle-sw { bottom: -4px; left: -4px; cursor: nesw-resize; }
+    .handle-se { bottom: -4px; right: -4px; cursor: nwse-resize; }
+    .viewer-controls { position: absolute; top: 10px; right: 10px; background: rgba(255,255,255,0.9); padding: 10px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.2); z-index: 100; }
+    .zoom-controls { display: flex; gap: 6px; margin-bottom: 10px; }
+    .zoom-btn { width: 32px; height: 32px; border: 1px solid #ddd; border-radius: 4px; cursor: pointer; font-size: 14px; display: flex; align-items: center; justify-content: center; }
+    .zoom-btn:hover { background: #e8f4fd; }
+    .zoom-value { font-size: 12px; font-weight: bold; text-align: center; margin-bottom: 10px; }
+    .image-info { font-size: 11px; color: #7f8c8d; margin-top: 8px; }
+    .class-selector { margin-top: 8px; width: 100%; padding: 6px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+    .edit-mode { border: 2px solid #f39c12; background: #fdf6e9; padding: 8px; margin-top: 10px; border-radius: 4px; font-size: 12px; }
+    .edit-mode h3 { font-size: 14px; margin-bottom: 6px; color: #e67e22; }
+    .edit-controls { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+    .edit-controls input { padding: 6px; border: 1px solid #ddd; border-radius: 4px; font-size: 12px; }
+    .edit-controls label { font-size: 11px; color: #7f8c8d; }
+    .btn-apply-edit { background: #27ae60; color: #fff; padding: 6px 12px; border: none; border-radius: 4px; cursor: pointer; font-size: 12px; margin-top: 6px; }
+    .btn-cancel-edit { background: #95a5a6; color: #fff; padding: 6px 12px; border: none; border-radius: 4px; cursor: pointer; font-size: 12px; margin-top: 6px; }
+    .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); z-index: 1000; align-items: center; justify-content: center; }
+    .modal-content { background: #fff; padding: 24px; border-radius: 8px; max-width: 500px; max-height: 90vh; overflow-y: auto; }
+    .modal h2 { margin-bottom: 16px; font-size: 18px; }
+    .modal p { margin-bottom: 16px; line-height: 1.5; }
+    .modal-buttons { display: flex; gap: 12px; justify-content: flex-end; }
+    .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: #333; color: #fff; padding: 10px 20px; border-radius: 4px; z-index: 2000; opacity: 0; transition: opacity 0.3s; }
+    .toast.show { opacity: 1; }
+    .toast.saved { background: #4caf50; }
+    .nav-info { text-align: center; font-size: 13px; color: #7f8c8d; margin: 8px 0; }
+    .negative-badge { background: #bdc3c7; color: #7f8c8d; padding: 2px 8px; border-radius: 10px; font-size: 11px; }
+    .save-status { margin-top: 8px; font-size: 11px; padding: 4px 8px; border-radius: 4px; display: none; }
+    .save-status.saved { background: #e8f5e9; color: #2e7d32; border: 1px solid #4caf50; }
+    .save-status.error { background: #fdebd0; color: #c62828; border: 1px solid #e74c3c; }
+    .view-mode-toggle { margin-top: 8px; font-size: 11px; }
+    .view-mode-toggle label { display: inline-block; margin-right: 12px; cursor: pointer; }
+    .view-mode-toggle input { margin-right: 4px; }
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="sidebar">
+        <div class="header">
+            <h1>SAUVC 2027 Annotation Review</h1>
+            <div class="subtitle">Pilot Dataset - 70 Images</div>
+            <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+            <div id="progressText" class="stats">
+                <div class="stat-box"><span class="stat-value" id="reviewedCount">0</span><span class="stat-label">Reviewed</span></div>
+                <div class="stat-box saved"><span class="stat-value" id="pendingCount">70</span><span class="stat-label">Pending</span></div>
+            </div>
+            <div class="stats">
+                <div class="stat-box"><span class="stat-value" id="approvedCount">0</span><span class="stat-label">Approved</span></div>
+                <div class="stat-box"><span class="stat-value" id="rejectedCount">0</span><span class="stat-label">Rejected</span></div>
+                <div class="stat-box"><span class="stat-value" id="uncertainCount">0</span><span class="stat-label">Uncertain</span></div>
+                <div class="stat-box"><span class="stat-value" id="negCount">0</span><span class="stat-label">Negative</span></div>
+            </div>
+            <div class="save-status" id="saveStatus">Not saved</div>
+            <div class="view-mode-toggle">
+                <label><input type="radio" name="viewMode" value="all" checked> All Images</label>
+                <label><input type="radio" name="viewMode" value="pending"> Pending Only</label>
+            </div>
+        </div>
+        <div class="controls">
+            <div class="btn-group">
+                <button class="btn-prev" id="btnPrev" onclick="prevImage()">&#9664; Prev</button>
+                <button class="btn-next" id="btnNext" onclick="nextImage()">Next &#9654;</button>
+            </div>
+            <div class="btn-group">
+                <button class="btn-approve" onclick="setReview('approved')">&#10003; Approve</button>
+                <button class="btn-reject" onclick="setReview('rejected')">&#10007; Reject</button>
+                <button class="btn-uncertain" onclick="setReview('uncertain')">&#9888; Uncertain</button>
+            </div>
+            <button class="btn-reset" onclick="resetImage()">Reset Image</button>
+            <button class="btn-save" id="btnSave" onclick="saveReviewData()">&#10003; Save Progress</button>
+            <button class="btn-reload" id="btnReload" onclick="reloadReviewData()">&#8630; Reload Progress</button>
+            <button class="btn-export" onclick="exportYOLO()">Export YOLO Labels</button>
+            <div style="margin-top: 12px; font-size: 11px; color: #7f8c8d;">
+                Keyboard: &larr; &rarr; Prev/Next | 1 Approve | 2 Reject | 3 Uncertain | S Save | R Reload
+            </div>
+        </div>
+        <div class="annotation-list" id="annotationList">
+            <div style="padding: 16px; color: #7f8c8d; font-size: 13px;">No annotations for this image</div>
+        </div>
+    </div>
+    <div class="main">
+        <div class="image-viewer" id="imageViewer">
+            <div class="viewer-controls">
+                <div class="zoom-controls">
+                    <button class="zoom-btn" onclick="zoomOut()">&#8722;</button>
+                    <button class="zoom-btn" onclick="zoomIn()">&#43;</button>
+                    <button class="zoom-btn" onclick="resetZoom()">Fit</button>
+                </div>
+                <div class="zoom-value" id="zoomValue">100%</div>
+                <div class="image-info" id="imageInfo">Loading...</div>
+            </div>
+            <div class="image-container" id="imageContainer">
+                <img id="viewerImg" class="viewer-img" alt="SAUVC image">
+                <div class="annotation-overlay" id="annotationOverlay"></div>
+            </div>
+            <div class="edit-mode" id="editMode" style="display: none;">
+                <h3>Edit Annotation</h3>
+                <div class="edit-controls">
+                    <div>
+                        <label>Class ID</label>
+                        <input type="number" id="editClassId" min="0" max="5" step="1">
+                    </div>
+                    <div>
+                        <label>X Center</label>
+                        <input type="number" id="editX" step="0.000001">
+                    </div>
+                    <div>
+                        <label>Y Center</label>
+                        <input type="number" id="editY" step="0.000001">
+                    </div>
+                    <div>
+                        <label>Width</label>
+                        <input type="number" id="editW" step="0.000001">
+                    </div>
+                    <div>
+                        <label>Height</label>
+                        <input type="number" id="editH" step="0.000001">
+                    </div>
+                </div>
+                <button class="btn-apply-edit" onclick="applyEdit()">Apply Edit</button>
+                <button class="btn-cancel-edit" onclick="cancelEdit()">Cancel</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal" id="exportModal">
+    <div class="modal-content">
+        <h2>Export Reviewed Annotations</h2>
+        <p>Export all reviewed annotations in YOLO format, preserving the six-class schema and original train/val/test splits.</p>
+        <div style="margin-bottom: 16px;">
+            <label style="display: block; margin-bottom: 6px; font-size: 12px; font-weight: bold;">Output Directory Name</label>
+            <input type="text" id="exportDirName" value="reviewed_labels" style="width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px;">
+        </div>
+        <div class="modal-buttons">
+            <button class="btn-reset" onclick="closeExportModal()">Cancel</button>
+            <button class="btn-export" onclick="downloadYOLO()">Download ZIP</button>
+        </div>
+    </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const CLASS_MAP = {
+    0: "red_ball",
+    1: "blue_ball",
+    2: "gate_left",
+    3: "gate_right",
+    4: "red_drum",
+    5: "blue_drum",
+};
+
+const CLASS_COLORS = {
+    0: "#e74c3c", // red_ball - red
+    1: "#3498db", // blue_ball - blue
+    2: "#e67e22", // gate_left - orange
+    3: "#27ae60", // gate_right - green
+    4: "#9b59b6", // red_drum - purple
+    5: "#34495e", // blue_drum - dark blue
+};
+
+let manifest = null;
+let currentIndex = 0;
+let currentImage = null;
+let currentAnnotations = [];
+let zoomLevel = 1;
+let panX = 0;
+let panY = 0;
+let isDragging = false;
+let startX, startY;
+let currentEditIndex = null;
+let reviewData = {}; // sample_id -> { status, annotations }
+let viewMode = 'all'; // 'all' or 'pending'
+
+// API base path
+const API_BASE = '/api';
+
+// Load manifest
+async function loadManifest() {
+    try {
+        const response = await fetch('manifest.json');
+        manifest = await response.json();
+        await loadReviewData();
+        initReview();
+    } catch (err) {
+        showToast('Failed to load manifest: ' + err.message, 'error');
+    }
+}
+
+// Load review data from server (persistent file)
+async function loadReviewData() {
+    try {
+        const response = await fetch('/api/review');
+        if (response.ok) {
+            reviewData = await response.json();
+            showToast('Review data loaded from server', 'info');
+        } else {
+            reviewData = {};
+        }
+    } catch (err) {
+        showToast('Could not load review data from server: ' + err.message, 'error');
+        reviewData = {};
+    }
+}
+
+// Save review data to server (persistent file)
+async function saveReviewData() {
+    if (!currentImage) {
+        showToast('No image loaded', 'error');
+        return;
+    }
+    try {
+        const response = await fetch('/api/review', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(reviewData),
+        });
+        if (response.ok) {
+            const saveStatus = document.getElementById('saveStatus');
+            saveStatus.textContent = 'Saved to disk';
+            saveStatus.className = 'save-status saved';
+            saveStatus.style.display = 'block';
+            setTimeout(() => { saveStatus.style.display = 'none'; }, 3000);
+            showToast('Review progress saved to disk', 'saved');
+        } else {
+            throw new Error('Save failed: ' + response.statusText);
+        }
+    } catch (err) {
+        showToast('Save failed: ' + err.message, 'error');
+    }
+}
+
+// Reload review data from server
+async function reloadReviewData() {
+    try {
+        const response = await fetch('/api/review');
+        if (response.ok) {
+            reviewData = await response.json();
+            updateStats();
+            updateInfo();
+            renderAnnotations();
+            renderAnnotationList();
+            showToast('Review data reloaded from disk', 'saved');
+        } else {
+            throw new Error('Reload failed: ' + response.statusText);
+        }
+    } catch (err) {
+        showToast('Reload failed: ' + err.message, 'error');
+    }
+}
+
+function initReview() {
+    // Initialize review data for each image
+    manifest.images.forEach(img => {
+        if (!reviewData[img.sample_id]) {
+            reviewData[img.sample_id] = {
+                status: 'pending',
+                annotations: img.annotations.map(ann => ({
+                    ...ann,
+                    review_status: 'pending',
+                    original_class_id: ann.class_id,
+                })),
+            };
+        }
+    });
+
+    updateStats();
+    loadImage(0);
+}
+
+function loadImage(index) {
+    if (index < 0 || index >= manifest.images.length) return;
+    currentIndex = index;
+    currentImage = manifest.images[index];
+
+    const imgElement = document.getElementById('viewerImg');
+    imgElement.src = currentImage.image_path + '?t=' + Date.now();
+    imgElement.onload = () => {
+        resetZoom();
+        renderAnnotations();
+        updateInfo();
+        updateStats();
+    };
+
+    // Nav buttons state
+    document.getElementById('btnPrev').disabled = index === 0;
+    document.getElementById('btnNext').disabled = index === manifest.images.length - 1;
+
+    // Highlight current annotation in sidebar
+    renderAnnotationList();
+}
+
+function resetZoom() {
+    zoomLevel = 1;
+    panX = 0;
+    panY = 0;
+    updateTransform();
+    document.getElementById('zoomValue').textContent = '100%';
+}
+
+function zoomIn() {
+    zoomLevel = Math.min(zoomLevel * 1.25, 5);
+    updateTransform();
+    document.getElementById('zoomValue').textContent = Math.round(zoomLevel * 100) + '%';
+}
+
+function zoomOut() {
+    zoomLevel = Math.max(zoomLevel / 1.25, 0.25);
+    updateTransform();
+    document.getElementById('zoomValue').textContent = Math.round(zoomLevel * 100) + '%';
+}
+
+function updateTransform() {
+    const container = document.getElementById('imageContainer');
+    const img = document.getElementById('viewerImg');
+    const viewer = document.getElementById('imageViewer');
+
+    const vw = viewer.clientWidth;
+    const vh = viewer.clientHeight;
+    const iw = img.naturalWidth * zoomLevel;
+    const ih = img.naturalHeight * zoomLevel;
+
+    // Center the image
+    let tx = (vw - iw) / 2 + panX;
+    let ty = (vh - ih) / 2 + panY;
+
+    // Clamp pan
+    const maxPanX = Math.max(0, (iw - vw) / 2);
+    const maxPanY = Math.max(0, (ih - vh) / 2);
+    panX = Math.max(-maxPanX, Math.min(maxPanX, panX));
+    panY = Math.max(-maxPanY, Math.min(maxPanY, panY));
+
+    tx = (vw - iw) / 2 + panX;
+    ty = (vh - ih) / 2 + panY;
+
+    container.style.transform = `translate(${tx}px, ${ty}px) scale(${zoomLevel})`;
+    container.style.transformOrigin = 'top left';
+}
+
+function renderAnnotations() {
+    const overlay = document.getElementById('annotationOverlay');
+    overlay.innerHTML = '';
+
+    const img = document.getElementById('viewerImg');
+    if (!img.naturalWidth) return;
+
+    const scaleX = img.clientWidth / img.naturalWidth;
+    const scaleY = img.clientHeight / img.naturalHeight;
+
+    const saved = reviewData[currentImage.sample_id];
+    const annots = saved ? saved.annotations : currentImage.annotations;
+
+    annots.forEach((ann, idx) => {
+        if (ann.error) return; // skip parse errors
+
+        const el = document.createElement('div');
+        el.className = 'ann-box';
+        el.style.position = 'absolute';
+        el.style.left = (ann.x_center * img.naturalWidth * scaleX - ann.width * img.naturalWidth * scaleX / 2) + 'px';
+        el.style.top = (ann.y_center * img.naturalHeight * scaleY - ann.height * img.naturalHeight * scaleY / 2) + 'px';
+        el.style.width = (ann.width * img.naturalWidth * scaleX) + 'px';
+        el.style.height = (ann.height * img.naturalHeight * scaleY) + 'px';
+        el.style.border = '2px solid ' + (CLASS_COLORS[ann.class_id] || '#999');
+        el.style.boxSizing = 'border-box';
+
+        const label = document.createElement('div');
+        label.className = 'ann-label';
+        label.style.background = CLASS_COLORS[ann.class_id] || '#999';
+        label.textContent = ann.class_name + (ann.review_status === 'approved' ? ' \u2713' : ann.review_status === 'rejected' ? ' \u2717' : ann.review_status === 'uncertain' ? ' ?' : '');
+        label.style.color = '#fff';
+        el.appendChild(label);
+
+        // Add resize handles
+        ['nw', 'ne', 'sw', 'se'].forEach(pos => {
+            const h = document.createElement('div');
+            h.className = 'ann-handle handle-' + pos;
+            h.style.borderColor = CLASS_COLORS[ann.class_id] || '#999';
+            h.onmousedown = (e) => startResize(e, idx, pos);
+            el.appendChild(h);
+        })
+
+        // Click to select for editing
+        el.onclick = (e) => {
+            e.stopPropagation();
+            selectAnnotation(idx);
+        };
+
+        // Set status styling
+        if (ann.review_status === 'approved') el.style.opacity = '0.7';
+        if (ann.review_status === 'rejected') el.style.opacity = '0.4';
+        if (ann.review_status === 'uncertain') el.style.borderStyle = 'dashed';
+
+        overlay.appendChild(el);
+    });
+}
+
+function selectAnnotation(index) {
+    currentEditIndex = index;
+    const ann = (reviewData[currentImage.sample_id] || currentImage).annotations[index];
+    document.getElementById('editMode').style.display = 'block';
+    document.getElementById('editClassId').value = ann.class_id;
+    document.getElementById('editX').value = ann.x_center;
+    document.getElementById('editY').value = ann.y_center;
+    document.getElementById('editW').value = ann.width;
+    document.getElementById('editH').value = ann.height;
+    renderAnnotations();
+}
+
+function cancelEdit() {
+    currentEditIndex = null;
+    document.getElementById('editMode').style.display = 'none';
+    renderAnnotations();
+}
+
+function applyEdit() {
+    if (currentEditIndex === null) return;
+    const ann = (reviewData[currentImage.sample_id] || currentImage).annotations[currentEditIndex];
+    ann.class_id = parseInt(document.getElementById('editClassId').value);
+    ann.x_center = parseFloat(document.getElementById('editX').value);
+    ann.y_center = parseFloat(document.getElementById('editY').value);
+    ann.width = parseFloat(document.getElementById('editW').value);
+    ann.height = parseFloat(document.getElementById('editH').value);
+    ann.class_name = CLASS_MAP[ann.class_id] || 'unknown';
+    ann.review_status = 'pending'; // Reset to pending after edit
+    cancelEdit();
+    renderAnnotations();
+    showToast('Annotation updated');
+}
+
+function renderAnnotationList() {
+    const list = document.getElementById('annotationList');
+    const saved = reviewData[currentImage.sample_id];
+    const annots = saved ? saved.annotations : currentImage.annotations;
+    const validAnns = annots.filter(a => !a.error);
+
+    if (validAnns.length === 0) {
+        if (currentImage.negative) {
+            list.innerHTML = '<div style="padding: 16px; color: #27ae60;">Negative image - no objects expected</div>';
+        } else {
+            list.innerHTML = '<div style="padding: 16px; color: #7f8c8d;">No annotations</div>';
+        }
+        return;
+    }
+
+    list.innerHTML = validAnns.map((ann, idx) => {
+        const statusClass = 'status-' + ann.review_status;
+        const isSelected = currentEditIndex === idx ? 'border-left: 3px solid #f39c12;' : '';
+        return `
+            <div class="annotation-item" style="${isSelected}" onclick="selectAnnotation(${idx})">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span class="ann-class">${ann.class_name}</span>
+                    <span class="status-badge ${statusClass}">${ann.review_status}</span>
+                </div>
+                <div class="ann-conf">Conf: ${ann.confidence} | Source: ${ann.source}</div>
+                <div class="ann-notes">${ann.notes || ''}</div>
+                <div style="font-size: 10px; color: #7f8c8d;">[${ann.x_center.toFixed(3)}, ${ann.y_center.toFixed(3)}, ${ann.width.toFixed(3)}, ${ann.height.toFixed(3)}]</div>
+            </div>
+        `;
+    }).join('');
+}
+
+function updateInfo() {
+    const info = document.getElementById('imageInfo');
+    const saved = reviewData[currentImage.sample_id];
+    const statusText = saved && saved.status !== 'pending' ?
+        `<span class="status-badge status-${saved.status}">${saved.status.toUpperCase()}</span>` :
+        '<span class="status-badge status-pending">PENDING</span>';
+
+    info.innerHTML = `
+        ${currentImage.file_name}<br>
+        Layout: ${currentImage.layout_id} | Split: ${currentImage.split}<br>
+        Variant: ${currentImage.variant_id} | ${currentImage.width}x${currentImage.height}<br>
+        ${currentImage.negative ? '<span class="negative-badge">NEGATIVE IMAGE</span>' : ''}<br>
+        Review: ${statusText}
+    `;
+}
+
+function setReview(status) {
+    if (!currentImage) return;
+    const annots = reviewData[currentImage.sample_id].annotations.map(a => ({
+        ...a,
+        review_status: status,
+    }));
+    reviewData[currentImage.sample_id] = {
+        status: status,
+        annotations: annots,
+    };
+    // Auto-save to server after each decision
+    saveReviewData().then(() => {
+        updateStats();
+        updateInfo();
+        renderAnnotations();
+        renderAnnotationList();
+        showToast(`Marked as ${status} & saved`);
+    }).catch(err => {
+        showToast(`Marked as ${status} (save failed: ${err.message})`, 'error');
+        updateStats();
+        updateInfo();
+        renderAnnotations();
+        renderAnnotationList();
+    });
+}
+
+function resetImage() {
+    if (!currentImage) return;
+    delete reviewData[currentImage.sample_id];
+    saveReviewData().then(() => {
+        updateStats();
+        updateInfo();
+        renderAnnotations();
+        renderAnnotationList();
+        showToast('Reset to pending & saved');
+    }).catch(err => {
+        showToast('Reset (save failed: ' + err.message + ')', 'error');
+    });
+}
+
+function prevImage() {
+    if (currentIndex > 0) loadImage(currentIndex - 1);
+}
+
+function nextImage() {
+    if (currentIndex < manifest.images.length - 1) loadImage(currentIndex + 1);
+}
+
+function updateStats() {
+    let reviewed = 0, approved = 0, rejected = 0, uncertain = 0, negative = 0;
+    manifest.images.forEach(img => {
+        const saved = reviewData[img.sample_id];
+        if (img.negative) negative++;
+        if (saved && saved.status !== 'pending') {
+            reviewed++;
+            if (saved.status === 'approved') approved++;
+            if (saved.status === 'rejected') rejected++;
+            if (saved.status === 'uncertain') uncertain++;
+        }
+    });
+    document.getElementById('reviewedCount').textContent = reviewed;
+    document.getElementById('pendingCount').textContent = manifest.images.length - reviewed;
+    document.getElementById('approvedCount').textContent = approved;
+    document.getElementById('rejectedCount').textContent = rejected;
+    document.getElementById('uncertainCount').textContent = uncertain;
+    document.getElementById('negCount').textContent = negative;
+
+    const pct = manifest.images.length > 0 ? Math.round((reviewed / manifest.images.length) * 100) : 0;
+    document.getElementById('progressFill').style.width = pct + '%';
+}
+
+function showToast(msg, type = 'info') {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.className = 'toast ' + (type === 'saved' ? 'saved' : '');
+    t.classList.add('show');
+    setTimeout(() => t.className = 'toast', 2000);
+}
+
+function closeExportModal() {
+    document.getElementById('exportModal').style.display = 'none';
+}
+
+function exportYOLO() {
+    document.getElementById('exportModal').style.display = 'flex';
+}
+
+async function downloadYOLO() {
+    const dirName = document.getElementById('exportDirName').value || 'reviewed_labels';
+    const jsZip = await loadJSZip();
+
+    const zip = new jsZip();
+    const reviewedCount = [];
+    const stats = { total: 0, byClass: {} };
+
+    manifest.images.forEach(img => {
+        const saved = reviewData[img.sample_id];
+        if (!saved || saved.status !== 'approved') return;
+
+        const annots = saved.annotations.filter(a => !a.error && a.review_status === 'approved');
+        if (annots.length === 0 && !img.negative) return;
+
+        const lines = annots.map(ann => {
+            stats.total++;
+            stats.byClass[ann.class_id] = (stats.byClass[ann.class_id] || 0) + 1;
+            return `${ann.class_id} ${ann.x_center.toFixed(6)} ${ann.y_center.toFixed(6)} ${ann.width.toFixed(6)} ${ann.height.toFixed(6)}`;
+        });
+
+        const fileName = img.file_name.split('/').pop();
+        const baseName = fileName.replace(/\.[^/.]+$/, "");
+        zip.file(`${dirName}/${img.split}/labels/${baseName}.txt`, lines.join('\n') + (lines.length ? '\n' : ''));
+        reviewedCount.push(img.sample_id);
+    });
+
+    // Also create dataset.yaml
+    const yamlContent = `nc: 6\nnames:\n  0: red_ball\n  1: blue_ball\n  2: gate_left\n  3: gate_right\n  4: red_drum\n  5: blue_drum\n`;
+    zip.file(`${dirName}/dataset.yaml`, yamlContent);
+
+    const blob = await zip.generateAsync({type: 'blob'});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = dirName + '.zip';
+    a.click();
+    URL.revokeObjectURL(url);
+
+    closeExportModal();
+    showToast(`Exported ${reviewedCount.length} reviewed images (${stats.total} annotations)`);
+}
+
+function loadJSZip() {
+    return new Promise((resolve, reject) => {
+        if (window.JSZip) {
+            resolve(window.JSZip);
+            return;
+        }
+        const script = document.createElement('script');
+        script.src = 'https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js';
+        script.onload = () => resolve(window.JSZip);
+        script.onerror = () => reject(new Error('Failed to load JSZip'));
+        document.head.appendChild(script);
+    });
+}
+
+// Keyboard navigation
+document.addEventListener('keydown', (e) => {
+    if (e.target.tagName === 'INPUT') return;
+    if (e.key === 'ArrowLeft') prevImage();
+    if (e.key === 'ArrowRight') nextImage();
+    if (e.key === '1') setReview('approved');
+    if (e.key === '2') setReview('rejected');
+    if (e.key === '3') setReview('uncertain');
+    if (e.key === 's' || e.key === 'S') saveReviewData();
+    if (e.key === 'r' || e.key === 'R') reloadReviewData();
+});
+
+// View mode toggle
+document.addEventListener('DOMContentLoaded', () => {
+    const viewModeRadios = document.querySelectorAll('input[name="viewMode"]');
+    viewModeRadios.forEach(radio => {
+        radio.addEventListener('change', (e) => {
+            viewMode = e.target.value;
+            renderAnnotationList();
+        });
+    });
+});
+
+// Image drag to pan
+const container = document.getElementById('imageContainer');
+container.addEventListener('mousedown', (e) => {
+    isDragging = true;
+    startX = e.clientX - panX;
+    startY = e.clientY - panY;
+    container.style.cursor = 'grabbing';
+});
+document.addEventListener('mousemove', (e) => {
+    if (!isDragging) return;
+    panX = e.clientX - startX;
+    panY = e.clientY - startY;
+    updateTransform();
+});
+document.addEventListener('mouseup', () => {
+    isDragging = false;
+    container.style.cursor = 'grab';
+});
+
+// Start
+loadManifest();
+</script>
+</body>
+</html>

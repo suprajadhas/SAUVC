@@ -1,0 +1,54 @@
+# SAUVC 2027 - Dataset Configuration
+# Source: docs/rulebook_analysis.md Section 7 (Dataset-vs-Rulebook Class Gap Analysis)
+
+version: "1.0"
+competition: "SAUVC 2027"
+
+# Hugging Face dataset (do not download full 36 GB without explicit permission)
+huggingface:
+  dataset_id: "jack-www/sauvc-v1"
+  config: "rgb"
+  revision: "main"
+  license: "mit"
+  total_size_gb: 38
+  full_download: false
+  selective_inspection: true
+
+splits:
+  train:
+    images: 2700
+    layouts: 30
+  val:
+    images: 900
+    layouts: 10
+  test:
+    images: 900
+    layouts: 10
+  total_images: 4500
+  total_layouts: 50
+  negative_images: 900
+
+image:
+  native_width: 1920
+  native_height: 1200
+  down_width: 1280
+  down_height: 800
+  format: "png"
+  color_space: "RGB"
+
+annotation:
+  format: "COCO-compatible"
+  bbox_format: "[x, y, width, height]"  # native pixels
+  mask_format: "uncompressed column-major RLE"
+  colour_source: "metadata"  # Colours/states in per-image/world-object metadata
+
+# Class gap: six target classes are NOT native dataset categories.
+# Colour-disambiguation or additional annotation required before training.
+class_gap:
+  target_classes_missing: [red_ball, blue_ball, gate_left, gate_right, red_drum, blue_drum]
+  auto_mapping_forbidden: true
+  required_action: "colour-disambiguation workflow using metadata join, OR additional annotation"
+
+storage:
+  check_disk_space_before_download: true
+  min_free_gb: 50

@@ -1,0 +1,50 @@
+# Virtual environments
+venv*/
+.venv/
+venv312/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ROS2 / colcon build artifacts
+build/
+install/
+log/
+
+# Generated outputs & large data
+outputs/
+models/checkpoints/
+*.onnx
+*.pt
+*.pth
+*.weights
+*.bag
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

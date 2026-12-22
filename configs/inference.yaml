@@ -1,0 +1,52 @@
+# SAUVC 2027 - Inference Configuration
+# Standalone ONNX Runtime inference pipeline (VS Code / onboard).
+# Must reproduce training preprocessing and postprocessing exactly.
+# Source: docs/mission_requirements.md Section 7
+
+version: "1.0"
+competition: "SAUVC 2027"
+
+model:
+  onnx_path: "deployment_package/models/best.onnx"
+  classes_yaml: "deployment_package/configs/classes.yaml"
+  preprocessing_yaml: "deployment_package/configs/preprocessing.yaml"
+  input_size: [640, 640]
+  num_classes: 6
+  input_layout: "NCHW"
+  input_dtype: "float32"
+
+inference:
+  conf_threshold: 0.25
+  iou_threshold: 0.45
+  apply_nms: true
+  max_detections: 100
+  input_source: "image"  # image | video | camera
+  camera_index: 0
+
+postprocessing:
+  decode_outputs: true
+  confidence_filter: true
+  nms: true
+  coordinate_scaling: "letterbox_inverse"
+  rgb_bgr_handling: "BGR_input_to_RGB_model"
+
+output:
+  draw_boxes: true
+  draw_labels: true
+  draw_confidence: true
+  draw_count: true
+  save_annotated_images: true
+  save_annotated_videos: true
+  save_json: true
+  json_output_path: "outputs/predictions/detections.json"
+
+comparison:
+  compare_pytorch_onnx: true
+  sample_inputs_required: true
+  numerical_tolerance: 1e-5
+
+inputs:
+  single_image: true
+  multiple_images: true
+  video_file: true
+  live_camera: true
