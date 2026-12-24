@@ -1,0 +1,128 @@
+{
+  "timestamp": "2026-12-16T07:20:19Z",
+  "phase": "D.4",
+  "objective": "Execute pilot human review and annotation workflow preparation",
+  "work_executed": {
+    "step1_readiness_check": {
+      "images_verified": 70,
+      "annotations_verified": 353,
+      "class_distribution": {
+        "0": 44,
+        "1": 13,
+        "2": 45,
+        "3": 45,
+        "4": 154,
+        "5": 52
+      },
+      "negative_images": 12,
+      "splits": {
+        "train": 26,
+        "val": 18,
+        "test": 26
+      },
+      "missing_images": 0,
+      "box_errors": 0,
+      "roboflow_sync": "confirmed - 70 images, 353 annotations, 0 duplicates"
+    },
+    "step2_class_schema": {
+      "existing_classes_preserved": {
+        "0": "red_ball",
+        "1": "blue_ball",
+        "2": "gate_left",
+        "3": "gate_right",
+        "4": "red_drum",
+        "5": "blue_drum"
+      },
+      "proposed_additional_classes": {
+        "6": "orange_flare",
+        "7": "red_flare",
+        "8": "yellow_flare",
+        "9": "blue_flare",
+        "10": "golf_ball",
+        "11": "surfacing_square",
+        "12": "qualification_gate"
+      },
+      "rofoflow_class_match": "confirmed - all 6 names match",
+      "schema_expansion_blocker": "7 new classes not in Roboflow; requires schema expansion approval",
+      "class_id_mapping_exposed": false
+    },
+    "step3_annotation_automation": {
+      "total_boxes_validated": 353,
+      "box_errors": 0,
+      "oversized_boxes": 0,
+      "duplicate_boxes": 0,
+      "small_boxes_flagged": 24,
+      "images_without_proposals": 0,
+      "negative_images_with_boxes": 0,
+      "box_count_range": "1-9 per image, mean 6.1"
+    },
+    "step4_review_workflow": {
+      "review_manifest_created": true,
+      "images_for_review": 70,
+      "proposals_to_review": 353,
+      "negative_images": 12,
+      "non_negative_images": 58,
+      "roboflow_annotate_instructions": "provided"
+    },
+    "step5_acceleration": {
+      "batches_planned": 8,
+      "total_estimated_images": 4430,
+      "batches": [
+        {
+          "id": 1,
+          "name": "drum_colour_verification",
+          "images": 500
+        },
+        {
+          "id": 2,
+          "name": "gate_component_verification",
+          "images": 500
+        },
+        {
+          "id": 3,
+          "name": "ball_colour_verification",
+          "images": 300
+        },
+        {
+          "id": 4,
+          "name": "flare_detection",
+          "images": 1000
+        },
+        {
+          "id": 5,
+          "name": "golf_ball_detection",
+          "images": 300
+        },
+        {
+          "id": 6,
+          "name": "surfacing_square_detection",
+          "images": 500
+        },
+        {
+          "id": 7,
+          "name": "qualification_gate_detection",
+          "images": 500
+        },
+        {
+          "id": 8,
+          "name": "negative_images",
+          "images": 830
+        }
+      ]
+    }
+  },
+  "human_reviewed_images": 0,
+  "human_reviewed_annotations": 0,
+  "roboflow_changes": 0,
+  "roboflow_images_unchanged": 70,
+  "roboflow_annotations_unchanged": 353,
+  "dataset_versions_created": 0,
+  "preprocessing_changed": false,
+  "local_files_modified": false,
+  "blockers": [
+    "7 proposed classes (IDs 6-12) not in Roboflow; requires schema expansion approval",
+    "Class ID mapping not exposed via Roboflow API; requires dataset version creation (not approved)",
+    "Preprocessing mismatch: Roboflow 512\u00d7512 stretch vs local 640\u00d7640 letterbox"
+  ],
+  "next_action": "Human review of 353 pilot annotations in Roboflow Annotate (70 images)"
+}

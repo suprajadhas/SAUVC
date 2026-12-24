@@ -1,0 +1,112 @@
+{
+  "timestamp": "2026-12-16T08:20:57Z",
+  "local_config": {
+    "target_width": 640,
+    "target_height": 640,
+    "preserve_aspect_ratio": true,
+    "pad_color": [
+      114,
+      114,
+      114
+    ],
+    "interpolation": "linear"
+  },
+  "roboflow_config": {
+    "target_width": 512,
+    "target_height": 512,
+    "preserve_aspect_ratio": false,
+    "pad_color": null,
+    "interpolation": "linear"
+  },
+  "test_images": [
+    {
+      "filename": "layout_000__layout_000_view_00__light_0_haze_0.png",
+      "orig_w": 1920,
+      "orig_h": 1200,
+      "orig_aspect_ratio": 1.6,
+      "local_scale": 0.3333,
+      "local_pad": [
+        0,
+        120
+      ],
+      "local_aspect_ratio": 1.0,
+      "local_preserves_ar": false,
+      "rf_scale": 1.0,
+      "rf_aspect_ratio": 1.0,
+      "rf_preserves_ar": false,
+      "local_bbox": [
+        0.5,
+        0.5,
+        0.1,
+        0.0625
+      ],
+      "rf_bbox": [
+        1.875,
+        1.171875,
+        0.375,
+        0.234375
+      ]
+    },
+    {
+      "filename": "layout_003__layout_003_view_00__light_0_haze_0.png",
+      "orig_w": 1920,
+      "orig_h": 1200,
+      "orig_aspect_ratio": 1.6,
+      "local_scale": 0.3333,
+      "local_pad": [
+        0,
+        120
+      ],
+      "local_aspect_ratio": 1.0,
+      "local_preserves_ar": false,
+      "rf_scale": 1.0,
+      "rf_aspect_ratio": 1.0,
+      "rf_preserves_ar": false,
+      "local_bbox": [
+        0.5,
+        0.5,
+        0.1,
+        0.0625
+      ],
+      "rf_bbox": [
+        1.875,
+        1.171875,
+        0.375,
+        0.234375
+      ]
+    },
+    {
+      "filename": "layout_014__layout_014_view_00__light_0_haze_0.png",
+      "orig_w": 1920,
+      "orig_h": 1200,
+      "orig_aspect_ratio": 1.6,
+      "local_scale": 0.3333,
+      "local_pad": [
+        0,
+        120
+      ],
+      "local_aspect_ratio": 1.0,
+      "local_preserves_ar": false,
+      "rf_scale": 1.0,
+      "rf_aspect_ratio": 1.0,
+      "rf_preserves_ar": false,
+      "local_bbox": [
+        0.5,
+        0.5,
+        0.1,
+        0.0625
+      ],
+      "rf_bbox": [
+        1.875,
+        1.171875,
+        0.375,
+        0.234375
+      ]
+    }
+  ],
+  "conclusion": {
+    "local_preserves_aspect_ratio": false,
+    "roboflow_distorts_aspect_ratio": true,
+    "recommended": "Use local 640x640 letterbox preprocessing for training and inference"
+  }
+}

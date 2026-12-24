@@ -1,0 +1,27 @@
+{
+  "test_timestamp": "2026-12-16T06:11:19Z",
+  "project_id": "sauvc-workspace/sauvc-2027-six-class",
+  "test_image": {
+    "filename": "layout_000__layout_000_view_00__light_0_haze_0.png",
+    "image_id": "pdz7EGPNpsWfhNp06W0G"
+  },
+  "local_annotation_count": 4,
+  "save_annotation_call": {
+    "method": "rfapi.save_annotation()",
+    "is_prediction": true,
+    "overwrite": true,
+    "add_to_dataset": null,
+    "result": "{'success': True}",
+    "test_status": "SUCCESS"
+  },
+  "verification": {
+    "found": true,
+    "duplicate_count": 1,
+    "final_labels": [],
+    "final_label_count": 0,
+    "no_duplicate": true
+  },
+  "local_labels_modified": false,
+  "dataset_version_created": false,
+  "training_started": false
+}

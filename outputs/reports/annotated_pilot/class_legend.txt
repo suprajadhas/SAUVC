@@ -1,0 +1,22 @@
+SAUVC 2027 - Six-Class Schema (FIXED)
+==================================================
+
+Class ID | Class Name   | BGR Colour
+---------------------------------------------
+       0 | red_ball     | BGR(0, 0, 255)
+       1 | blue_ball    | BGR(255, 0, 0)
+       2 | gate_left    | BGR(0, 165, 255)
+       3 | gate_right   | BGR(0, 255, 0)
+       4 | red_drum     | BGR(128, 0, 128)
+       5 | blue_drum    | BGR(255, 0, 255)
+
+Colour codes (OpenCV BGR):
+  Red_ball (0):    Red
+  Blue_ball (1):   Blue
+  Gate_left (2):   Orange
+  Gate_right (3):  Green
+  Red_drum (4):    Purple
+  Blue_drum (5):   Magenta
+
+All annotations are UNVERIFIED automatic proposals.
+Human review required before use in training.

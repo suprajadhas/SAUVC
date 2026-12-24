@@ -1,0 +1,30 @@
+{
+  "batch_id": "batch_001",
+  "batch_name": "Batch 1 - Layouts 001, 002",
+  "start_time": "2026-12-16T08:57:33Z",
+  "end_time": "2026-12-16T08:57:33Z",
+  "layout_split_map": {
+    "train": [
+      "layout_001",
+      "layout_002"
+    ],
+    "val": [],
+    "test": []
+  },
+  "total_layouts": 2,
+  "total_images": 0,
+  "total_annotations": 0,
+  "skipped_duplicates": 0,
+  "skipped_duplicate_files": [],
+  "class_distribution": {
+    "red_ball": 0,
+    "blue_ball": 0,
+    "gate_left": 0,
+    "gate_right": 0,
+    "red_drum": 0,
+    "blue_drum": 0
+  },
+  "images": [],
+  "errors": [],
+  "status": "completed"
+}

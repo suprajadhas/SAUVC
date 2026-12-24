@@ -1,0 +1,1130 @@
+{
+  "total_selected": 70,
+  "layout_split_map": {
+    "layout_000": "train",
+    "layout_010": "train",
+    "layout_003": "val",
+    "layout_013": "val",
+    "layout_004": "test",
+    "layout_014": "test"
+  },
+  "approved_variants": [
+    "light_0_haze_0",
+    "light_0_haze_2",
+    "light_1_haze_1",
+    "light_2_haze_2"
+  ],
+  "targets_per_layout": {
+    "gate": 3,
+    "drum": 3,
+    "golf_ball": 3,
+    "negative": 2,
+    "mixed": 2
+  },
+  "selections": {
+    "layout_000": {
+      "split": "train",
+      "count": 13,
+      "images": [
+        {
+          "file_name": "images/layout_000__layout_000_view_00__light_0_haze_0.png",
+          "sample_id": "layout_000__layout_000_view_00__light_0_haze_0",
+          "split": "train",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_000",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_00__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "gate"
+          ]
+        },
+        {
+          "file_name": "images/layout_000__layout_000_view_01__light_0_haze_0.png",
+          "sample_id": "layout_000__layout_000_view_01__light_0_haze_0",
+          "split": "train",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_000",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_01__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "gate"
+          ]
+        },
+        {
+          "file_name": "images/layout_000__layout_000_view_02__light_0_haze_0.png",
+          "sample_id": "layout_000__layout_000_view_02__light_0_haze_0",
+          "split": "train",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_000",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_02__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball"
+          ]
+        },
+        {
+          "file_name": "images/layout_000__layout_000_view_03__light_0_haze_0.png",
+          "sample_id": "layout_000__layout_000_view_03__light_0_haze_0",
+          "split": "train",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_000",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_03__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball",
+            "marker"
+          ]
+        },
+        {
+          "file_name": "images/layout_000__layout_000_view_04__light_0_haze_0.png",
+          "sample_id": "layout_000__layout_000_view_04__light_0_haze_0",
+          "split": "train",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_000",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_04__light_0_haze_0.png",
+          "negative": false,
+          "width": 1280,
+          "height": 800,
+          "categories": [
+            "drum",
+            "pinger"
+          ]
+        },
+        {
+          "file_name": "images/layout_000__layout_000_view_05__light_0_haze_0.png",
+          "sample_id": "layout_000__layout_000_view_05__light_0_haze_0",
+          "split": "train",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_000",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_05__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum"
+          ]
+        },
+        {
+          "file_name": "images/layout_000__layout_000_view_06__light_0_haze_0.png",
+          "sample_id": "layout_000__layout_000_view_06__light_0_haze_0",
+          "split": "train",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_000",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_06__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball"
+          ]
+        },
+        {
+          "file_name": "images/layout_000__layout_000_view_07__light_0_haze_0.png",
+          "sample_id": "layout_000__layout_000_view_07__light_0_haze_0",
+          "split": "train",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_000",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_07__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball"
+          ]
+        },
+        {
+          "file_name": "images/layout_000__layout_000_view_08__light_0_haze_0.png",
+          "sample_id": "layout_000__layout_000_view_08__light_0_haze_0",
+          "split": "train",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_000",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_08__light_0_haze_0.png",
+          "negative": true,
+          "width": 1920,
+          "height": 1200,
+          "categories": []
+        },
+        {
+          "file_name": "images/layout_000__layout_000_view_09__light_0_haze_0.png",
+          "sample_id": "layout_000__layout_000_view_09__light_0_haze_0",
+          "split": "train",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_000",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_09__light_0_haze_0.png",
+          "negative": true,
+          "width": 1920,
+          "height": 1200,
+          "categories": []
+        },
+        {
+          "file_name": "images/layout_000__layout_000_view_00__light_0_haze_2.png",
+          "sample_id": "layout_000__layout_000_view_00__light_0_haze_2",
+          "split": "train",
+          "variant_id": "light_0_haze_2",
+          "layout_id": "layout_000",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_00__light_0_haze_2.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "gate"
+          ]
+        },
+        {
+          "file_name": "images/layout_000__layout_000_view_01__light_0_haze_2.png",
+          "sample_id": "layout_000__layout_000_view_01__light_0_haze_2",
+          "split": "train",
+          "variant_id": "light_0_haze_2",
+          "layout_id": "layout_000",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_01__light_0_haze_2.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "gate"
+          ]
+        },
+        {
+          "file_name": "images/layout_000__layout_000_view_02__light_0_haze_2.png",
+          "sample_id": "layout_000__layout_000_view_02__light_0_haze_2",
+          "split": "train",
+          "variant_id": "light_0_haze_2",
+          "layout_id": "layout_000",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_02__light_0_haze_2.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball"
+          ]
+        }
+      ]
+    },
+    "layout_003": {
+      "split": "val",
+      "count": 13,
+      "images": [
+        {
+          "file_name": "images/layout_003__layout_003_view_00__light_0_haze_0.png",
+          "sample_id": "layout_003__layout_003_view_00__light_0_haze_0",
+          "split": "val",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_003",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_00__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball"
+          ]
+        },
+        {
+          "file_name": "images/layout_003__layout_003_view_01__light_0_haze_0.png",
+          "sample_id": "layout_003__layout_003_view_01__light_0_haze_0",
+          "split": "val",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_003",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_01__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "gate"
+          ]
+        },
+        {
+          "file_name": "images/layout_003__layout_003_view_02__light_0_haze_0.png",
+          "sample_id": "layout_003__layout_003_view_02__light_0_haze_0",
+          "split": "val",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_003",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_02__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball"
+          ]
+        },
+        {
+          "file_name": "images/layout_003__layout_003_view_03__light_0_haze_0.png",
+          "sample_id": "layout_003__layout_003_view_03__light_0_haze_0",
+          "split": "val",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_003",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_03__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball",
+            "marker"
+          ]
+        },
+        {
+          "file_name": "images/layout_003__layout_003_view_04__light_0_haze_0.png",
+          "sample_id": "layout_003__layout_003_view_04__light_0_haze_0",
+          "split": "val",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_003",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_04__light_0_haze_0.png",
+          "negative": false,
+          "width": 1280,
+          "height": 800,
+          "categories": [
+            "drum"
+          ]
+        },
+        {
+          "file_name": "images/layout_003__layout_003_view_05__light_0_haze_0.png",
+          "sample_id": "layout_003__layout_003_view_05__light_0_haze_0",
+          "split": "val",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_003",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_05__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum"
+          ]
+        },
+        {
+          "file_name": "images/layout_003__layout_003_view_06__light_0_haze_0.png",
+          "sample_id": "layout_003__layout_003_view_06__light_0_haze_0",
+          "split": "val",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_003",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_06__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball"
+          ]
+        },
+        {
+          "file_name": "images/layout_003__layout_003_view_07__light_0_haze_0.png",
+          "sample_id": "layout_003__layout_003_view_07__light_0_haze_0",
+          "split": "val",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_003",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_07__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball"
+          ]
+        },
+        {
+          "file_name": "images/layout_003__layout_003_view_08__light_0_haze_0.png",
+          "sample_id": "layout_003__layout_003_view_08__light_0_haze_0",
+          "split": "val",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_003",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_08__light_0_haze_0.png",
+          "negative": true,
+          "width": 1920,
+          "height": 1200,
+          "categories": []
+        },
+        {
+          "file_name": "images/layout_003__layout_003_view_09__light_0_haze_0.png",
+          "sample_id": "layout_003__layout_003_view_09__light_0_haze_0",
+          "split": "val",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_003",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_09__light_0_haze_0.png",
+          "negative": true,
+          "width": 1920,
+          "height": 1200,
+          "categories": []
+        },
+        {
+          "file_name": "images/layout_003__layout_003_view_00__light_0_haze_2.png",
+          "sample_id": "layout_003__layout_003_view_00__light_0_haze_2",
+          "split": "val",
+          "variant_id": "light_0_haze_2",
+          "layout_id": "layout_003",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_00__light_0_haze_2.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball"
+          ]
+        },
+        {
+          "file_name": "images/layout_003__layout_003_view_01__light_0_haze_2.png",
+          "sample_id": "layout_003__layout_003_view_01__light_0_haze_2",
+          "split": "val",
+          "variant_id": "light_0_haze_2",
+          "layout_id": "layout_003",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_01__light_0_haze_2.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "gate"
+          ]
+        },
+        {
+          "file_name": "images/layout_003__layout_003_view_02__light_0_haze_2.png",
+          "sample_id": "layout_003__layout_003_view_02__light_0_haze_2",
+          "split": "val",
+          "variant_id": "light_0_haze_2",
+          "layout_id": "layout_003",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_02__light_0_haze_2.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball"
+          ]
+        }
+      ]
+    },
+    "layout_004": {
+      "split": "test",
+      "count": 13,
+      "images": [
+        {
+          "file_name": "images/layout_004__layout_004_view_00__light_0_haze_0.png",
+          "sample_id": "layout_004__layout_004_view_00__light_0_haze_0",
+          "split": "test",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_004",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_00__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball"
+          ]
+        },
+        {
+          "file_name": "images/layout_004__layout_004_view_01__light_0_haze_0.png",
+          "sample_id": "layout_004__layout_004_view_01__light_0_haze_0",
+          "split": "test",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_004",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_01__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "gate"
+          ]
+        },
+        {
+          "file_name": "images/layout_004__layout_004_view_02__light_0_haze_0.png",
+          "sample_id": "layout_004__layout_004_view_02__light_0_haze_0",
+          "split": "test",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_004",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_02__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball"
+          ]
+        },
+        {
+          "file_name": "images/layout_004__layout_004_view_03__light_0_haze_0.png",
+          "sample_id": "layout_004__layout_004_view_03__light_0_haze_0",
+          "split": "test",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_004",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_03__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball",
+            "marker"
+          ]
+        },
+        {
+          "file_name": "images/layout_004__layout_004_view_04__light_0_haze_0.png",
+          "sample_id": "layout_004__layout_004_view_04__light_0_haze_0",
+          "split": "test",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_004",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_04__light_0_haze_0.png",
+          "negative": false,
+          "width": 1280,
+          "height": 800,
+          "categories": [
+            "drum",
+            "pinger"
+          ]
+        },
+        {
+          "file_name": "images/layout_004__layout_004_view_05__light_0_haze_0.png",
+          "sample_id": "layout_004__layout_004_view_05__light_0_haze_0",
+          "split": "test",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_004",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_05__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum"
+          ]
+        },
+        {
+          "file_name": "images/layout_004__layout_004_view_06__light_0_haze_0.png",
+          "sample_id": "layout_004__layout_004_view_06__light_0_haze_0",
+          "split": "test",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_004",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_06__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball"
+          ]
+        },
+        {
+          "file_name": "images/layout_004__layout_004_view_07__light_0_haze_0.png",
+          "sample_id": "layout_004__layout_004_view_07__light_0_haze_0",
+          "split": "test",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_004",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_07__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball"
+          ]
+        },
+        {
+          "file_name": "images/layout_004__layout_004_view_08__light_0_haze_0.png",
+          "sample_id": "layout_004__layout_004_view_08__light_0_haze_0",
+          "split": "test",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_004",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_08__light_0_haze_0.png",
+          "negative": true,
+          "width": 1920,
+          "height": 1200,
+          "categories": []
+        },
+        {
+          "file_name": "images/layout_004__layout_004_view_09__light_0_haze_0.png",
+          "sample_id": "layout_004__layout_004_view_09__light_0_haze_0",
+          "split": "test",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_004",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_09__light_0_haze_0.png",
+          "negative": true,
+          "width": 1920,
+          "height": 1200,
+          "categories": []
+        },
+        {
+          "file_name": "images/layout_004__layout_004_view_00__light_0_haze_2.png",
+          "sample_id": "layout_004__layout_004_view_00__light_0_haze_2",
+          "split": "test",
+          "variant_id": "light_0_haze_2",
+          "layout_id": "layout_004",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_00__light_0_haze_2.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball"
+          ]
+        },
+        {
+          "file_name": "images/layout_004__layout_004_view_01__light_0_haze_2.png",
+          "sample_id": "layout_004__layout_004_view_01__light_0_haze_2",
+          "split": "test",
+          "variant_id": "light_0_haze_2",
+          "layout_id": "layout_004",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_01__light_0_haze_2.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "gate"
+          ]
+        },
+        {
+          "file_name": "images/layout_004__layout_004_view_02__light_0_haze_2.png",
+          "sample_id": "layout_004__layout_004_view_02__light_0_haze_2",
+          "split": "test",
+          "variant_id": "light_0_haze_2",
+          "layout_id": "layout_004",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_02__light_0_haze_2.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball"
+          ]
+        }
+      ]
+    },
+    "layout_010": {
+      "split": "train",
+      "count": 13,
+      "images": [
+        {
+          "file_name": "images/layout_010__layout_010_view_00__light_0_haze_0.png",
+          "sample_id": "layout_010__layout_010_view_00__light_0_haze_0",
+          "split": "train",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_010",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_00__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "gate"
+          ]
+        },
+        {
+          "file_name": "images/layout_010__layout_010_view_01__light_0_haze_0.png",
+          "sample_id": "layout_010__layout_010_view_01__light_0_haze_0",
+          "split": "train",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_010",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_01__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "gate"
+          ]
+        },
+        {
+          "file_name": "images/layout_010__layout_010_view_02__light_0_haze_0.png",
+          "sample_id": "layout_010__layout_010_view_02__light_0_haze_0",
+          "split": "train",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_010",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_02__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "golf_ball"
+          ]
+        },
+        {
+          "file_name": "images/layout_010__layout_010_view_03__light_0_haze_0.png",
+          "sample_id": "layout_010__layout_010_view_03__light_0_haze_0",
+          "split": "train",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_010",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_03__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball",
+            "marker"
+          ]
+        },
+        {
+          "file_name": "images/layout_010__layout_010_view_04__light_0_haze_0.png",
+          "sample_id": "layout_010__layout_010_view_04__light_0_haze_0",
+          "split": "train",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_010",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_04__light_0_haze_0.png",
+          "negative": false,
+          "width": 1280,
+          "height": 800,
+          "categories": [
+            "drum",
+            "pinger"
+          ]
+        },
+        {
+          "file_name": "images/layout_010__layout_010_view_05__light_0_haze_0.png",
+          "sample_id": "layout_010__layout_010_view_05__light_0_haze_0",
+          "split": "train",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_010",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_05__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum"
+          ]
+        },
+        {
+          "file_name": "images/layout_010__layout_010_view_06__light_0_haze_0.png",
+          "sample_id": "layout_010__layout_010_view_06__light_0_haze_0",
+          "split": "train",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_010",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_06__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "golf_ball"
+          ]
+        },
+        {
+          "file_name": "images/layout_010__layout_010_view_07__light_0_haze_0.png",
+          "sample_id": "layout_010__layout_010_view_07__light_0_haze_0",
+          "split": "train",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_010",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_07__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "golf_ball"
+          ]
+        },
+        {
+          "file_name": "images/layout_010__layout_010_view_08__light_0_haze_0.png",
+          "sample_id": "layout_010__layout_010_view_08__light_0_haze_0",
+          "split": "train",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_010",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_08__light_0_haze_0.png",
+          "negative": true,
+          "width": 1920,
+          "height": 1200,
+          "categories": []
+        },
+        {
+          "file_name": "images/layout_010__layout_010_view_09__light_0_haze_0.png",
+          "sample_id": "layout_010__layout_010_view_09__light_0_haze_0",
+          "split": "train",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_010",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_09__light_0_haze_0.png",
+          "negative": true,
+          "width": 1920,
+          "height": 1200,
+          "categories": []
+        },
+        {
+          "file_name": "images/layout_010__layout_010_view_00__light_0_haze_2.png",
+          "sample_id": "layout_010__layout_010_view_00__light_0_haze_2",
+          "split": "train",
+          "variant_id": "light_0_haze_2",
+          "layout_id": "layout_010",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_00__light_0_haze_2.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "gate"
+          ]
+        },
+        {
+          "file_name": "images/layout_010__layout_010_view_01__light_0_haze_2.png",
+          "sample_id": "layout_010__layout_010_view_01__light_0_haze_2",
+          "split": "train",
+          "variant_id": "light_0_haze_2",
+          "layout_id": "layout_010",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_01__light_0_haze_2.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "gate"
+          ]
+        },
+        {
+          "file_name": "images/layout_010__layout_010_view_02__light_0_haze_2.png",
+          "sample_id": "layout_010__layout_010_view_02__light_0_haze_2",
+          "split": "train",
+          "variant_id": "light_0_haze_2",
+          "layout_id": "layout_010",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_02__light_0_haze_2.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "golf_ball"
+          ]
+        }
+      ]
+    },
+    "layout_013": {
+      "split": "val",
+      "count": 5,
+      "images": [
+        {
+          "file_name": "images/layout_013__layout_013_view_00__light_0_haze_0.png",
+          "sample_id": "layout_013__layout_013_view_00__light_0_haze_0",
+          "split": "val",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_013",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_013__layout_013_view_00__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "gate"
+          ]
+        },
+        {
+          "file_name": "images/layout_013__layout_013_view_01__light_0_haze_0.png",
+          "sample_id": "layout_013__layout_013_view_01__light_0_haze_0",
+          "split": "val",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_013",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_013__layout_013_view_01__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "gate"
+          ]
+        },
+        {
+          "file_name": "images/layout_013__layout_013_view_02__light_0_haze_0.png",
+          "sample_id": "layout_013__layout_013_view_02__light_0_haze_0",
+          "split": "val",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_013",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_013__layout_013_view_02__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "gate"
+          ]
+        },
+        {
+          "file_name": "images/layout_013__layout_013_view_08__light_0_haze_0.png",
+          "sample_id": "layout_013__layout_013_view_08__light_0_haze_0",
+          "split": "val",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_013",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_013__layout_013_view_08__light_0_haze_0.png",
+          "negative": true,
+          "width": 1920,
+          "height": 1200,
+          "categories": []
+        },
+        {
+          "file_name": "images/layout_013__layout_013_view_09__light_0_haze_0.png",
+          "sample_id": "layout_013__layout_013_view_09__light_0_haze_0",
+          "split": "val",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_013",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_013__layout_013_view_09__light_0_haze_0.png",
+          "negative": true,
+          "width": 1920,
+          "height": 1200,
+          "categories": []
+        }
+      ]
+    },
+    "layout_014": {
+      "split": "test",
+      "count": 13,
+      "images": [
+        {
+          "file_name": "images/layout_014__layout_014_view_00__light_0_haze_0.png",
+          "sample_id": "layout_014__layout_014_view_00__light_0_haze_0",
+          "split": "test",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_014",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_00__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball"
+          ]
+        },
+        {
+          "file_name": "images/layout_014__layout_014_view_01__light_0_haze_0.png",
+          "sample_id": "layout_014__layout_014_view_01__light_0_haze_0",
+          "split": "test",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_014",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_01__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "gate"
+          ]
+        },
+        {
+          "file_name": "images/layout_014__layout_014_view_02__light_0_haze_0.png",
+          "sample_id": "layout_014__layout_014_view_02__light_0_haze_0",
+          "split": "test",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_014",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_02__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball"
+          ]
+        },
+        {
+          "file_name": "images/layout_014__layout_014_view_03__light_0_haze_0.png",
+          "sample_id": "layout_014__layout_014_view_03__light_0_haze_0",
+          "split": "test",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_014",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_03__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball",
+            "marker"
+          ]
+        },
+        {
+          "file_name": "images/layout_014__layout_014_view_04__light_0_haze_0.png",
+          "sample_id": "layout_014__layout_014_view_04__light_0_haze_0",
+          "split": "test",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_014",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_04__light_0_haze_0.png",
+          "negative": false,
+          "width": 1280,
+          "height": 800,
+          "categories": [
+            "drum",
+            "pinger"
+          ]
+        },
+        {
+          "file_name": "images/layout_014__layout_014_view_05__light_0_haze_0.png",
+          "sample_id": "layout_014__layout_014_view_05__light_0_haze_0",
+          "split": "test",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_014",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_05__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum"
+          ]
+        },
+        {
+          "file_name": "images/layout_014__layout_014_view_06__light_0_haze_0.png",
+          "sample_id": "layout_014__layout_014_view_06__light_0_haze_0",
+          "split": "test",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_014",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_06__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball"
+          ]
+        },
+        {
+          "file_name": "images/layout_014__layout_014_view_07__light_0_haze_0.png",
+          "sample_id": "layout_014__layout_014_view_07__light_0_haze_0",
+          "split": "test",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_014",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_07__light_0_haze_0.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball"
+          ]
+        },
+        {
+          "file_name": "images/layout_014__layout_014_view_08__light_0_haze_0.png",
+          "sample_id": "layout_014__layout_014_view_08__light_0_haze_0",
+          "split": "test",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_014",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_08__light_0_haze_0.png",
+          "negative": true,
+          "width": 1920,
+          "height": 1200,
+          "categories": []
+        },
+        {
+          "file_name": "images/layout_014__layout_014_view_09__light_0_haze_0.png",
+          "sample_id": "layout_014__layout_014_view_09__light_0_haze_0",
+          "split": "test",
+          "variant_id": "light_0_haze_0",
+          "layout_id": "layout_014",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_09__light_0_haze_0.png",
+          "negative": true,
+          "width": 1920,
+          "height": 1200,
+          "categories": []
+        },
+        {
+          "file_name": "images/layout_014__layout_014_view_00__light_0_haze_2.png",
+          "sample_id": "layout_014__layout_014_view_00__light_0_haze_2",
+          "split": "test",
+          "variant_id": "light_0_haze_2",
+          "layout_id": "layout_014",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_00__light_0_haze_2.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball"
+          ]
+        },
+        {
+          "file_name": "images/layout_014__layout_014_view_01__light_0_haze_2.png",
+          "sample_id": "layout_014__layout_014_view_01__light_0_haze_2",
+          "split": "test",
+          "variant_id": "light_0_haze_2",
+          "layout_id": "layout_014",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_01__light_0_haze_2.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "gate"
+          ]
+        },
+        {
+          "file_name": "images/layout_014__layout_014_view_02__light_0_haze_2.png",
+          "sample_id": "layout_014__layout_014_view_02__light_0_haze_2",
+          "split": "test",
+          "variant_id": "light_0_haze_2",
+          "layout_id": "layout_014",
+          "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_02__light_0_haze_2.png",
+          "negative": false,
+          "width": 1920,
+          "height": 1200,
+          "categories": [
+            "drum",
+            "flare",
+            "gate",
+            "golf_ball"
+          ]
+        }
+      ]
+    }
+  }
+}

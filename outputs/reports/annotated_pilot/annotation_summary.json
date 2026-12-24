@@ -1,0 +1,577 @@
+{
+  "version": "1.0",
+  "total_images": 70,
+  "total_annotations_drawn": 353,
+  "class_distribution": {
+    "red_ball": 44,
+    "blue_ball": 13,
+    "gate_left": 45,
+    "gate_right": 45,
+    "red_drum": 154,
+    "blue_drum": 52
+  },
+  "images": [
+    {
+      "file_name": "layout_000__layout_000_view_00__light_0_haze_0.png",
+      "sample_id": "layout_000__layout_000_view_00__light_0_haze_0",
+      "annotation_count": 6,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_000__layout_000_view_00__light_0_haze_2.png",
+      "sample_id": "layout_000__layout_000_view_00__light_0_haze_2",
+      "annotation_count": 6,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_000__layout_000_view_01__light_0_haze_0.png",
+      "sample_id": "layout_000__layout_000_view_01__light_0_haze_0",
+      "annotation_count": 6,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_000__layout_000_view_01__light_0_haze_2.png",
+      "sample_id": "layout_000__layout_000_view_01__light_0_haze_2",
+      "annotation_count": 6,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_000__layout_000_view_02__light_0_haze_0.png",
+      "sample_id": "layout_000__layout_000_view_02__light_0_haze_0",
+      "annotation_count": 8,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_000__layout_000_view_02__light_0_haze_2.png",
+      "sample_id": "layout_000__layout_000_view_02__light_0_haze_2",
+      "annotation_count": 8,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_000__layout_000_view_03__light_0_haze_0.png",
+      "sample_id": "layout_000__layout_000_view_03__light_0_haze_0",
+      "annotation_count": 9,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_000__layout_000_view_04__light_0_haze_0.png",
+      "sample_id": "layout_000__layout_000_view_04__light_0_haze_0",
+      "annotation_count": 1,
+      "is_negative": false,
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "file_name": "layout_000__layout_000_view_05__light_0_haze_0.png",
+      "sample_id": "layout_000__layout_000_view_05__light_0_haze_0",
+      "annotation_count": 4,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_000__layout_000_view_06__light_0_haze_0.png",
+      "sample_id": "layout_000__layout_000_view_06__light_0_haze_0",
+      "annotation_count": 8,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_000__layout_000_view_07__light_0_haze_0.png",
+      "sample_id": "layout_000__layout_000_view_07__light_0_haze_0",
+      "annotation_count": 8,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_000__layout_000_view_08__light_0_haze_0.png",
+      "sample_id": "layout_000__layout_000_view_08__light_0_haze_0",
+      "annotation_count": 0,
+      "is_negative": true,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_000__layout_000_view_09__light_0_haze_0.png",
+      "sample_id": "layout_000__layout_000_view_09__light_0_haze_0",
+      "annotation_count": 0,
+      "is_negative": true,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_003__layout_003_view_00__light_0_haze_0.png",
+      "sample_id": "layout_003__layout_003_view_00__light_0_haze_0",
+      "annotation_count": 7,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_003__layout_003_view_00__light_0_haze_2.png",
+      "sample_id": "layout_003__layout_003_view_00__light_0_haze_2",
+      "annotation_count": 7,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_003__layout_003_view_01__light_0_haze_0.png",
+      "sample_id": "layout_003__layout_003_view_01__light_0_haze_0",
+      "annotation_count": 6,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_003__layout_003_view_01__light_0_haze_2.png",
+      "sample_id": "layout_003__layout_003_view_01__light_0_haze_2",
+      "annotation_count": 6,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_003__layout_003_view_02__light_0_haze_0.png",
+      "sample_id": "layout_003__layout_003_view_02__light_0_haze_0",
+      "annotation_count": 8,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_003__layout_003_view_02__light_0_haze_2.png",
+      "sample_id": "layout_003__layout_003_view_02__light_0_haze_2",
+      "annotation_count": 8,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_003__layout_003_view_03__light_0_haze_0.png",
+      "sample_id": "layout_003__layout_003_view_03__light_0_haze_0",
+      "annotation_count": 8,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_003__layout_003_view_04__light_0_haze_0.png",
+      "sample_id": "layout_003__layout_003_view_04__light_0_haze_0",
+      "annotation_count": 1,
+      "is_negative": false,
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "file_name": "layout_003__layout_003_view_05__light_0_haze_0.png",
+      "sample_id": "layout_003__layout_003_view_05__light_0_haze_0",
+      "annotation_count": 4,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_003__layout_003_view_06__light_0_haze_0.png",
+      "sample_id": "layout_003__layout_003_view_06__light_0_haze_0",
+      "annotation_count": 7,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_003__layout_003_view_07__light_0_haze_0.png",
+      "sample_id": "layout_003__layout_003_view_07__light_0_haze_0",
+      "annotation_count": 7,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_003__layout_003_view_08__light_0_haze_0.png",
+      "sample_id": "layout_003__layout_003_view_08__light_0_haze_0",
+      "annotation_count": 0,
+      "is_negative": true,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_003__layout_003_view_09__light_0_haze_0.png",
+      "sample_id": "layout_003__layout_003_view_09__light_0_haze_0",
+      "annotation_count": 0,
+      "is_negative": true,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_004__layout_004_view_00__light_0_haze_0.png",
+      "sample_id": "layout_004__layout_004_view_00__light_0_haze_0",
+      "annotation_count": 8,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_004__layout_004_view_00__light_0_haze_2.png",
+      "sample_id": "layout_004__layout_004_view_00__light_0_haze_2",
+      "annotation_count": 8,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_004__layout_004_view_01__light_0_haze_0.png",
+      "sample_id": "layout_004__layout_004_view_01__light_0_haze_0",
+      "annotation_count": 6,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_004__layout_004_view_01__light_0_haze_2.png",
+      "sample_id": "layout_004__layout_004_view_01__light_0_haze_2",
+      "annotation_count": 6,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_004__layout_004_view_02__light_0_haze_0.png",
+      "sample_id": "layout_004__layout_004_view_02__light_0_haze_0",
+      "annotation_count": 8,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_004__layout_004_view_02__light_0_haze_2.png",
+      "sample_id": "layout_004__layout_004_view_02__light_0_haze_2",
+      "annotation_count": 8,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_004__layout_004_view_03__light_0_haze_0.png",
+      "sample_id": "layout_004__layout_004_view_03__light_0_haze_0",
+      "annotation_count": 9,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_004__layout_004_view_04__light_0_haze_0.png",
+      "sample_id": "layout_004__layout_004_view_04__light_0_haze_0",
+      "annotation_count": 1,
+      "is_negative": false,
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "file_name": "layout_004__layout_004_view_05__light_0_haze_0.png",
+      "sample_id": "layout_004__layout_004_view_05__light_0_haze_0",
+      "annotation_count": 4,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_004__layout_004_view_06__light_0_haze_0.png",
+      "sample_id": "layout_004__layout_004_view_06__light_0_haze_0",
+      "annotation_count": 8,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_004__layout_004_view_07__light_0_haze_0.png",
+      "sample_id": "layout_004__layout_004_view_07__light_0_haze_0",
+      "annotation_count": 8,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_004__layout_004_view_08__light_0_haze_0.png",
+      "sample_id": "layout_004__layout_004_view_08__light_0_haze_0",
+      "annotation_count": 0,
+      "is_negative": true,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_004__layout_004_view_09__light_0_haze_0.png",
+      "sample_id": "layout_004__layout_004_view_09__light_0_haze_0",
+      "annotation_count": 0,
+      "is_negative": true,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_010__layout_010_view_00__light_0_haze_0.png",
+      "sample_id": "layout_010__layout_010_view_00__light_0_haze_0",
+      "annotation_count": 6,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_010__layout_010_view_00__light_0_haze_2.png",
+      "sample_id": "layout_010__layout_010_view_00__light_0_haze_2",
+      "annotation_count": 6,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_010__layout_010_view_01__light_0_haze_0.png",
+      "sample_id": "layout_010__layout_010_view_01__light_0_haze_0",
+      "annotation_count": 6,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_010__layout_010_view_01__light_0_haze_2.png",
+      "sample_id": "layout_010__layout_010_view_01__light_0_haze_2",
+      "annotation_count": 6,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_010__layout_010_view_02__light_0_haze_0.png",
+      "sample_id": "layout_010__layout_010_view_02__light_0_haze_0",
+      "annotation_count": 5,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_010__layout_010_view_02__light_0_haze_2.png",
+      "sample_id": "layout_010__layout_010_view_02__light_0_haze_2",
+      "annotation_count": 5,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_010__layout_010_view_03__light_0_haze_0.png",
+      "sample_id": "layout_010__layout_010_view_03__light_0_haze_0",
+      "annotation_count": 7,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_010__layout_010_view_04__light_0_haze_0.png",
+      "sample_id": "layout_010__layout_010_view_04__light_0_haze_0",
+      "annotation_count": 2,
+      "is_negative": false,
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "file_name": "layout_010__layout_010_view_05__light_0_haze_0.png",
+      "sample_id": "layout_010__layout_010_view_05__light_0_haze_0",
+      "annotation_count": 4,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_010__layout_010_view_06__light_0_haze_0.png",
+      "sample_id": "layout_010__layout_010_view_06__light_0_haze_0",
+      "annotation_count": 5,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_010__layout_010_view_07__light_0_haze_0.png",
+      "sample_id": "layout_010__layout_010_view_07__light_0_haze_0",
+      "annotation_count": 5,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_010__layout_010_view_08__light_0_haze_0.png",
+      "sample_id": "layout_010__layout_010_view_08__light_0_haze_0",
+      "annotation_count": 0,
+      "is_negative": true,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_010__layout_010_view_09__light_0_haze_0.png",
+      "sample_id": "layout_010__layout_010_view_09__light_0_haze_0",
+      "annotation_count": 0,
+      "is_negative": true,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_013__layout_013_view_00__light_0_haze_0.png",
+      "sample_id": "layout_013__layout_013_view_00__light_0_haze_0",
+      "annotation_count": 2,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_013__layout_013_view_01__light_0_haze_0.png",
+      "sample_id": "layout_013__layout_013_view_01__light_0_haze_0",
+      "annotation_count": 2,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_013__layout_013_view_02__light_0_haze_0.png",
+      "sample_id": "layout_013__layout_013_view_02__light_0_haze_0",
+      "annotation_count": 4,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_013__layout_013_view_08__light_0_haze_0.png",
+      "sample_id": "layout_013__layout_013_view_08__light_0_haze_0",
+      "annotation_count": 0,
+      "is_negative": true,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_013__layout_013_view_09__light_0_haze_0.png",
+      "sample_id": "layout_013__layout_013_view_09__light_0_haze_0",
+      "annotation_count": 0,
+      "is_negative": true,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_014__layout_014_view_00__light_0_haze_0.png",
+      "sample_id": "layout_014__layout_014_view_00__light_0_haze_0",
+      "annotation_count": 8,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_014__layout_014_view_00__light_0_haze_2.png",
+      "sample_id": "layout_014__layout_014_view_00__light_0_haze_2",
+      "annotation_count": 8,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_014__layout_014_view_01__light_0_haze_0.png",
+      "sample_id": "layout_014__layout_014_view_01__light_0_haze_0",
+      "annotation_count": 6,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_014__layout_014_view_01__light_0_haze_2.png",
+      "sample_id": "layout_014__layout_014_view_01__light_0_haze_2",
+      "annotation_count": 6,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_014__layout_014_view_02__light_0_haze_0.png",
+      "sample_id": "layout_014__layout_014_view_02__light_0_haze_0",
+      "annotation_count": 9,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_014__layout_014_view_02__light_0_haze_2.png",
+      "sample_id": "layout_014__layout_014_view_02__light_0_haze_2",
+      "annotation_count": 9,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_014__layout_014_view_03__light_0_haze_0.png",
+      "sample_id": "layout_014__layout_014_view_03__light_0_haze_0",
+      "annotation_count": 8,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_014__layout_014_view_04__light_0_haze_0.png",
+      "sample_id": "layout_014__layout_014_view_04__light_0_haze_0",
+      "annotation_count": 1,
+      "is_negative": false,
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "file_name": "layout_014__layout_014_view_05__light_0_haze_0.png",
+      "sample_id": "layout_014__layout_014_view_05__light_0_haze_0",
+      "annotation_count": 4,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_014__layout_014_view_06__light_0_haze_0.png",
+      "sample_id": "layout_014__layout_014_view_06__light_0_haze_0",
+      "annotation_count": 8,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_014__layout_014_view_07__light_0_haze_0.png",
+      "sample_id": "layout_014__layout_014_view_07__light_0_haze_0",
+      "annotation_count": 8,
+      "is_negative": false,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_014__layout_014_view_08__light_0_haze_0.png",
+      "sample_id": "layout_014__layout_014_view_08__light_0_haze_0",
+      "annotation_count": 0,
+      "is_negative": true,
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file_name": "layout_014__layout_014_view_09__light_0_haze_0.png",
+      "sample_id": "layout_014__layout_014_view_09__light_0_haze_0",
+      "annotation_count": 0,
+      "is_negative": true,
+      "width": 1920,
+      "height": 1200
+    }
+  ],
+  "errors": [],
+  "missing_images": []
+}

@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-12-16T07:17:09Z",
+  "local_schema": {
+    "0": "red_ball",
+    "1": "blue_ball",
+    "2": "gate_left",
+    "3": "gate_right",
+    "4": "red_drum",
+    "5": "blue_drum"
+  },
+  "proposed_schema": {
+    "6": "orange_flare",
+    "7": "red_flare",
+    "8": "yellow_flare",
+    "9": "blue_flare",
+    "10": "golf_ball",
+    "11": "surfacing_square",
+    "12": "qualification_gate"
+  },
+  "rf_class_names": [
+    "blue_ball",
+    "blue_drum",
+    "gate_left",
+    "gate_right",
+    "red_ball",
+    "red_drum"
+  ],
+  "overlap": [
+    "blue_ball",
+    "blue_drum",
+    "gate_left",
+    "gate_right",
+    "red_ball",
+    "red_drum"
+  ],
+  "missing_from_rf": [],
+  "extra_in_rf": [],
+  "proposed_not_in_rf": [
+    "blue_flare",
+    "golf_ball",
+    "orange_flare",
+    "qualification_gate",
+    "red_flare",
+    "surfacing_square",
+    "yellow_flare"
+  ],
+  "blockers": [
+    "7 proposed classes not in Roboflow (need schema expansion): ['blue_flare', 'golf_ball', 'orange_flare', 'qualification_gate', 'red_flare', 'surfacing_square', 'yellow_flare']"
+  ],
+  "schema_ready": false,
+  "class_id_mapping_exposed": false,
+  "requires_dataset_version_for_id_verification": true
+}

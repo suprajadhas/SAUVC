@@ -1,0 +1,571 @@
+{
+  "total_requested": 70,
+  "success_count": 70,
+  "fail_count": 0,
+  "total_size_bytes": 139034851,
+  "total_size_mb": 132.59,
+  "average_size_kb": 1939.7,
+  "output_directory": "outputs\\reports\\pilot_images",
+  "results": [
+    {
+      "file_name": "images/layout_000__layout_000_view_00__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_00__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_000__layout_000_view_00__light_0_haze_0.png",
+      "file_size_bytes": 2366729,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_000__layout_000_view_01__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_01__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_000__layout_000_view_01__light_0_haze_0.png",
+      "file_size_bytes": 2398833,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_000__layout_000_view_02__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_02__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_000__layout_000_view_02__light_0_haze_0.png",
+      "file_size_bytes": 2303962,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_000__layout_000_view_03__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_03__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_000__layout_000_view_03__light_0_haze_0.png",
+      "file_size_bytes": 2389483,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_000__layout_000_view_04__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_04__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_000__layout_000_view_04__light_0_haze_0.png",
+      "file_size_bytes": 862756,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_000__layout_000_view_05__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_05__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_000__layout_000_view_05__light_0_haze_0.png",
+      "file_size_bytes": 2316957,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_000__layout_000_view_06__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_06__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_000__layout_000_view_06__light_0_haze_0.png",
+      "file_size_bytes": 2400654,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_000__layout_000_view_07__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_07__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_000__layout_000_view_07__light_0_haze_0.png",
+      "file_size_bytes": 2411645,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_000__layout_000_view_08__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_08__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_000__layout_000_view_08__light_0_haze_0.png",
+      "file_size_bytes": 1385228,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_000__layout_000_view_09__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_09__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_000__layout_000_view_09__light_0_haze_0.png",
+      "file_size_bytes": 2825321,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_000__layout_000_view_00__light_0_haze_2.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_00__light_0_haze_2.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_000__layout_000_view_00__light_0_haze_2.png",
+      "file_size_bytes": 1369982,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_000__layout_000_view_01__light_0_haze_2.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_01__light_0_haze_2.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_000__layout_000_view_01__light_0_haze_2.png",
+      "file_size_bytes": 1431582,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_000__layout_000_view_02__light_0_haze_2.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_000__layout_000_view_02__light_0_haze_2.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_000__layout_000_view_02__light_0_haze_2.png",
+      "file_size_bytes": 1310797,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_003__layout_003_view_00__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_00__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_003__layout_003_view_00__light_0_haze_0.png",
+      "file_size_bytes": 2249856,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_003__layout_003_view_01__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_01__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_003__layout_003_view_01__light_0_haze_0.png",
+      "file_size_bytes": 2373618,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_003__layout_003_view_02__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_02__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_003__layout_003_view_02__light_0_haze_0.png",
+      "file_size_bytes": 2334698,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_003__layout_003_view_03__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_03__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_003__layout_003_view_03__light_0_haze_0.png",
+      "file_size_bytes": 2385546,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_003__layout_003_view_04__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_04__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_003__layout_003_view_04__light_0_haze_0.png",
+      "file_size_bytes": 844661,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_003__layout_003_view_05__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_05__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_003__layout_003_view_05__light_0_haze_0.png",
+      "file_size_bytes": 2294264,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_003__layout_003_view_06__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_06__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_003__layout_003_view_06__light_0_haze_0.png",
+      "file_size_bytes": 2458106,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_003__layout_003_view_07__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_07__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_003__layout_003_view_07__light_0_haze_0.png",
+      "file_size_bytes": 2461168,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_003__layout_003_view_08__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_08__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_003__layout_003_view_08__light_0_haze_0.png",
+      "file_size_bytes": 1376990,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_003__layout_003_view_09__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_09__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_003__layout_003_view_09__light_0_haze_0.png",
+      "file_size_bytes": 2756329,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_003__layout_003_view_00__light_0_haze_2.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_00__light_0_haze_2.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_003__layout_003_view_00__light_0_haze_2.png",
+      "file_size_bytes": 1271692,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_003__layout_003_view_01__light_0_haze_2.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_01__light_0_haze_2.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_003__layout_003_view_01__light_0_haze_2.png",
+      "file_size_bytes": 1422559,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_003__layout_003_view_02__light_0_haze_2.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_003__layout_003_view_02__light_0_haze_2.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_003__layout_003_view_02__light_0_haze_2.png",
+      "file_size_bytes": 1353803,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_004__layout_004_view_00__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_00__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_004__layout_004_view_00__light_0_haze_0.png",
+      "file_size_bytes": 2222247,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_004__layout_004_view_01__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_01__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_004__layout_004_view_01__light_0_haze_0.png",
+      "file_size_bytes": 2380196,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_004__layout_004_view_02__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_02__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_004__layout_004_view_02__light_0_haze_0.png",
+      "file_size_bytes": 2326277,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_004__layout_004_view_03__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_03__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_004__layout_004_view_03__light_0_haze_0.png",
+      "file_size_bytes": 2438301,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_004__layout_004_view_04__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_04__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_004__layout_004_view_04__light_0_haze_0.png",
+      "file_size_bytes": 863934,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_004__layout_004_view_05__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_05__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_004__layout_004_view_05__light_0_haze_0.png",
+      "file_size_bytes": 2306664,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_004__layout_004_view_06__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_06__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_004__layout_004_view_06__light_0_haze_0.png",
+      "file_size_bytes": 2472781,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_004__layout_004_view_07__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_07__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_004__layout_004_view_07__light_0_haze_0.png",
+      "file_size_bytes": 2477603,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_004__layout_004_view_08__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_08__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_004__layout_004_view_08__light_0_haze_0.png",
+      "file_size_bytes": 1377497,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_004__layout_004_view_09__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_09__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_004__layout_004_view_09__light_0_haze_0.png",
+      "file_size_bytes": 2706985,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_004__layout_004_view_00__light_0_haze_2.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_00__light_0_haze_2.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_004__layout_004_view_00__light_0_haze_2.png",
+      "file_size_bytes": 1266174,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_004__layout_004_view_01__light_0_haze_2.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_01__light_0_haze_2.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_004__layout_004_view_01__light_0_haze_2.png",
+      "file_size_bytes": 1429181,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_004__layout_004_view_02__light_0_haze_2.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_004__layout_004_view_02__light_0_haze_2.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_004__layout_004_view_02__light_0_haze_2.png",
+      "file_size_bytes": 1355439,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_010__layout_010_view_00__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_00__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_010__layout_010_view_00__light_0_haze_0.png",
+      "file_size_bytes": 2307009,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_010__layout_010_view_01__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_01__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_010__layout_010_view_01__light_0_haze_0.png",
+      "file_size_bytes": 2374499,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_010__layout_010_view_02__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_02__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_010__layout_010_view_02__light_0_haze_0.png",
+      "file_size_bytes": 2303384,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_010__layout_010_view_03__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_03__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_010__layout_010_view_03__light_0_haze_0.png",
+      "file_size_bytes": 2489458,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_010__layout_010_view_04__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_04__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_010__layout_010_view_04__light_0_haze_0.png",
+      "file_size_bytes": 868373,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_010__layout_010_view_05__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_05__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_010__layout_010_view_05__light_0_haze_0.png",
+      "file_size_bytes": 2323368,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_010__layout_010_view_06__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_06__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_010__layout_010_view_06__light_0_haze_0.png",
+      "file_size_bytes": 2345316,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_010__layout_010_view_07__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_07__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_010__layout_010_view_07__light_0_haze_0.png",
+      "file_size_bytes": 2349534,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_010__layout_010_view_08__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_08__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_010__layout_010_view_08__light_0_haze_0.png",
+      "file_size_bytes": 1381714,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_010__layout_010_view_09__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_09__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_010__layout_010_view_09__light_0_haze_0.png",
+      "file_size_bytes": 2866491,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_010__layout_010_view_00__light_0_haze_2.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_00__light_0_haze_2.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_010__layout_010_view_00__light_0_haze_2.png",
+      "file_size_bytes": 1358591,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_010__layout_010_view_01__light_0_haze_2.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_01__light_0_haze_2.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_010__layout_010_view_01__light_0_haze_2.png",
+      "file_size_bytes": 1493719,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_010__layout_010_view_02__light_0_haze_2.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_010__layout_010_view_02__light_0_haze_2.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_010__layout_010_view_02__light_0_haze_2.png",
+      "file_size_bytes": 1344531,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_013__layout_013_view_00__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_013__layout_013_view_00__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_013__layout_013_view_00__light_0_haze_0.png",
+      "file_size_bytes": 2326194,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_013__layout_013_view_01__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_013__layout_013_view_01__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_013__layout_013_view_01__light_0_haze_0.png",
+      "file_size_bytes": 2428882,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_013__layout_013_view_02__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_013__layout_013_view_02__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_013__layout_013_view_02__light_0_haze_0.png",
+      "file_size_bytes": 2406264,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_013__layout_013_view_08__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_013__layout_013_view_08__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_013__layout_013_view_08__light_0_haze_0.png",
+      "file_size_bytes": 1379590,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_013__layout_013_view_09__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_013__layout_013_view_09__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_013__layout_013_view_09__light_0_haze_0.png",
+      "file_size_bytes": 1755466,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_014__layout_014_view_00__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_00__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_014__layout_014_view_00__light_0_haze_0.png",
+      "file_size_bytes": 2338707,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_014__layout_014_view_01__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_01__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_014__layout_014_view_01__light_0_haze_0.png",
+      "file_size_bytes": 2366630,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_014__layout_014_view_02__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_02__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_014__layout_014_view_02__light_0_haze_0.png",
+      "file_size_bytes": 2335319,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_014__layout_014_view_03__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_03__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_014__layout_014_view_03__light_0_haze_0.png",
+      "file_size_bytes": 2254132,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_014__layout_014_view_04__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_04__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_014__layout_014_view_04__light_0_haze_0.png",
+      "file_size_bytes": 853441,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_014__layout_014_view_05__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_05__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_014__layout_014_view_05__light_0_haze_0.png",
+      "file_size_bytes": 2305500,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_014__layout_014_view_06__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_06__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_014__layout_014_view_06__light_0_haze_0.png",
+      "file_size_bytes": 2476754,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_014__layout_014_view_07__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_07__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_014__layout_014_view_07__light_0_haze_0.png",
+      "file_size_bytes": 2482384,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_014__layout_014_view_08__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_08__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_014__layout_014_view_08__light_0_haze_0.png",
+      "file_size_bytes": 1373791,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_014__layout_014_view_09__light_0_haze_0.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_09__light_0_haze_0.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_014__layout_014_view_09__light_0_haze_0.png",
+      "file_size_bytes": 2932560,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_014__layout_014_view_00__light_0_haze_2.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_00__light_0_haze_2.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_014__layout_014_view_00__light_0_haze_2.png",
+      "file_size_bytes": 1392953,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_014__layout_014_view_01__light_0_haze_2.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_01__light_0_haze_2.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_014__layout_014_view_01__light_0_haze_2.png",
+      "file_size_bytes": 1480181,
+      "error": null
+    },
+    {
+      "file_name": "images/layout_014__layout_014_view_02__light_0_haze_2.png",
+      "download_url": "https://huggingface.co/datasets/jack-www/sauvc-v1/resolve/main/images/layout_014__layout_014_view_02__light_0_haze_2.png",
+      "success": true,
+      "local_path": "outputs\\reports\\pilot_images\\layout_014__layout_014_view_02__light_0_haze_2.png",
+      "file_size_bytes": 1359618,
+      "error": null
+    }
+  ]
+}

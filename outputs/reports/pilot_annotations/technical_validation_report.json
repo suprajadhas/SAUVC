@@ -1,0 +1,82 @@
+{
+  "version": "1.0",
+  "stats": {
+    "total_images": 70,
+    "images_with_errors": 6,
+    "total_annotations": 353,
+    "invalid_bboxes": 0,
+    "invalid_class_ids": 0,
+    "duplicate_bboxes": 6,
+    "dimension_mismatches": 0,
+    "missing_annotations": 0,
+    "split_leakage": [],
+    "class_distribution": {
+      "red_ball": 44,
+      "blue_ball": 13,
+      "gate_left": 45,
+      "gate_right": 45,
+      "red_drum": 154,
+      "blue_drum": 52
+    }
+  },
+  "errors": [
+    {
+      "file_name": "images/layout_000__layout_000_view_00__light_0_haze_0.png",
+      "sample_id": "layout_000__layout_000_view_00__light_0_haze_0",
+      "errors": [],
+      "warnings": [
+        "Line 5: Possible duplicate bbox (center (0.463, 0.499))"
+      ]
+    },
+    {
+      "file_name": "images/layout_000__layout_000_view_00__light_0_haze_2.png",
+      "sample_id": "layout_000__layout_000_view_00__light_0_haze_2",
+      "errors": [],
+      "warnings": [
+        "Line 6: Possible duplicate bbox (center (0.468, 0.505))"
+      ]
+    },
+    {
+      "file_name": "images/layout_003__layout_003_view_01__light_0_haze_0.png",
+      "sample_id": "layout_003__layout_003_view_01__light_0_haze_0",
+      "errors": [],
+      "warnings": [
+        "Line 5: Possible duplicate bbox (center (0.404, 0.507))"
+      ]
+    },
+    {
+      "file_name": "images/layout_003__layout_003_view_01__light_0_haze_2.png",
+      "sample_id": "layout_003__layout_003_view_01__light_0_haze_2",
+      "errors": [],
+      "warnings": [
+        "Line 5: Possible duplicate bbox (center (0.397, 0.508))"
+      ]
+    },
+    {
+      "file_name": "images/layout_013__layout_013_view_02__light_0_haze_0.png",
+      "sample_id": "layout_013__layout_013_view_02__light_0_haze_0",
+      "errors": [],
+      "warnings": [
+        "Line 4: Possible duplicate bbox (center (0.97, 0.5))"
+      ]
+    },
+    {
+      "file_name": "images/layout_014__layout_014_view_03__light_0_haze_0.png",
+      "sample_id": "layout_014__layout_014_view_03__light_0_haze_0",
+      "errors": [],
+      "warnings": [
+        "Line 8: Possible duplicate bbox (center (0.152, 0.498))"
+      ]
+    }
+  ],
+  "warnings_count": 0,
+  "layout_splits": {
+    "layout_000": "train",
+    "layout_003": "val",
+    "layout_004": "test",
+    "layout_010": "train",
+    "layout_013": "val",
+    "layout_014": "test"
+  },
+  "split_leakage_count": 0
+}

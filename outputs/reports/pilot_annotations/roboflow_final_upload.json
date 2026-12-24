@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-12-16T06:23:46Z",
+  "missing_before": 4,
+  "successful": 4,
+  "failed": 0,
+  "results": [
+    {
+      "filename": "layout_014__layout_014_view_06__light_0_haze_0.png",
+      "image_id": "SOgsH8IkUkVhEC4HIQzX",
+      "split": "test",
+      "status": "success",
+      "annotation_count": 4
+    },
+    {
+      "filename": "layout_014__layout_014_view_07__light_0_haze_0.png",
+      "image_id": "R6qOP0ugf2dklEcSPGd7",
+      "split": "test",
+      "status": "success",
+      "annotation_count": 4
+    },
+    {
+      "filename": "layout_014__layout_014_view_08__light_0_haze_0.png",
+      "image_id": "DCMibRK7B6DLF0EwyGhb",
+      "split": "test",
+      "status": "success",
+      "annotation_count": 0
+    },
+    {
+      "filename": "layout_014__layout_014_view_09__light_0_haze_0.png",
+      "image_id": "07tPYk5cDNo8GjaWPHQB",
+      "split": "test",
+      "status": "success",
+      "annotation_count": 0
+    }
+  ],
+  "failed_items": []
+}

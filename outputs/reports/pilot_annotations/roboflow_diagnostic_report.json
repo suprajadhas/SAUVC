@@ -1,0 +1,94 @@
+{
+  "project_id": "sauvc-workspace/sauvc-2027-six-class",
+  "workspace": "SAUVC Workspace",
+  "diagnostic_timestamp": "2026-12-16T05:32:40.036387+00:00",
+  "raw_api_response": {
+    "workspace": {
+      "name": "SAUVC Workspace",
+      "url": "sauvc-workspace",
+      "members": 1
+    },
+    "project": {
+      "id": "sauvc-workspace/sauvc-2027-six-class",
+      "type": "object-detection",
+      "name": "sauvc-2027-six-class",
+      "created": 1797344583.267,
+      "updated": 1797398740.03,
+      "images": 0,
+      "unannotated": 33,
+      "annotation": "object-detection",
+      "versions": 0,
+      "public": false,
+      "multilabel": false,
+      "license": "Private",
+      "splits": {
+        "train": 0,
+        "valid": 0,
+        "test": 0,
+        "export": 0
+      },
+      "colors": {
+        "4": "#ff1493",
+        "5": "#0E7AFE",
+        "red_ball": "#C7FC00",
+        "blue_ball": "#8622FF",
+        "gate_left": "#FE0056",
+        "gate_right": "#00FFCE",
+        "red_drum": "#FF8000",
+        "blue_drum": "#00B7EB"
+      },
+      "classes": {
+        "4": 77,
+        "5": 26,
+        "red_ball": 0,
+        "blue_ball": 0,
+        "gate_left": 0,
+        "gate_right": 0,
+        "red_drum": 0,
+        "blue_drum": 0
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/bdXtL8k9kev5KqqM4fDw/wyU3Jj2hRGBxhdvHmUdw/original.jpg",
+        "thumb": "https://source.roboflow.com/bdXtL8k9kev5KqqM4fDw/wyU3Jj2hRGBxhdvHmUdw/thumb.jpg",
+        "annotation": null
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "augmentation": {}
+    },
+    "versions": []
+  },
+  "sdk_attributes": {
+    "name": "sauvc-2027-six-class",
+    "type": "object-detection",
+    "public": false,
+    "images": 0,
+    "classes": {
+      "4": 77,
+      "5": 26,
+      "red_ball": 0,
+      "blue_ball": 0,
+      "gate_left": 0,
+      "gate_right": 0,
+      "red_drum": 0,
+      "blue_drum": 0
+    },
+    "colors": {
+      "4": "#ff1493",
+      "5": "#0E7AFE",
+      "red_ball": "#C7FC00",
+      "blue_ball": "#8622FF",
+      "gate_left": "#FE0056",
+      "gate_right": "#00FFCE",
+      "red_drum": "#FF8000",
+      "blue_drum": "#00B7EB"
+    },
+    "id": "sauvc-workspace/sauvc-2027-six-class"
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "total_metadata_json_cached": 3601,
+  "total_metadata_jsonl_records": 4500,
+  "drum_analysis": {
+    "total_drums": 11524,
+    "drums_with_colour": 11524,
+    "drums_red": 8643,
+    "drums_blue": 2881,
+    "drums_colour_none": 0,
+    "drums_colour_other": 0,
+    "drum_colour_by_category": {
+      "blue": 2881,
+      "red": 8643
+    },
+    "drum_colour_by_layout": {
+      "layout_000": {
+        "blue": 90,
+        "red": 270
+      },
+      "layout_002": {
+        "blue": 90,
+        "red": 270
+      },
+      "layout_003": {
+        "red": 270,
+        "blue": 90
+      },
+      "layout_004": {
+        "red": 270,
+        "blue": 90
+      },
+      "layout_005": {
+        "red": 270,
+        "blue": 90
+      },
+      "layout_006": {
+        "blue": 90,
+        "red": 270
+      },
+      "layout_008": {
+        "red": 270,
+        "blue": 90
+      },
+      "layout_009": {
+        "blue": 90,
+        "red": 270
+      },
+      "layout_010": {
+        "red": 270,
+        "blue": 90
+      },
+      "layout_011": {
+        "blue": 90,
+        "red": 270
+      },
+      "layout_012": {
+        "blue": 90,
+        "red": 270
+      },
+      "layout_014": {
+        "red": 270,
+        "blue": 90
+      },
+      "layout_015": {
+        "blue": 90,
+        "red": 270
+      },
+      "layout_016": {
+        "red": 270,
+        "blue": 90
+      },
+      "layout_017": {
+        "red": 270,
+        "blue": 90
+      },
+      "layout_018": {
+        "blue": 90,
+        "red": 270
+      },
+      "layout_021": {
+        "blue": 90,
+        "red": 270
+      },
+      "layout_022": {
+        "red": 270,
+        "blue": 90
+      },
+      "layout_023": {
+        "red": 270,
+        "blue": 90
+      },
+      "layout_024": {
+        "red": 270,
+        "blue": 90
+      },
+      "layout_025": {
+        "red": 270,
+        "blue": 90
+      },
+      "layout_027": {
+        "red": 270,
+        "blue": 90
+      },
+      "layout_028": {
+        "red": 270,
+        "blue": 90
+      },
+      "layout_029": {
+        "red": 270,
+        "blue": 90
+      },
+      "layout_030": {
+        "red": 270,
+        "blue": 90
+      },
+      "layout_031": {
+        "red": 270,
+        "blue": 90
+      },
+      "layout_033": {
+        "red": 270,
+        "blue": 90
+      },
+      "layout_034": {
+        "red": 270,
+        "blue": 90
+      },
+      "layout_035": {
+        "red": 270,
+        "blue": 90
+      },
+      "layout_036": {
+        "blue": 90,
+        "red": 270
+      },
+      "layout_037": {
+        "red": 270,
+        "blue": 90
+      },
+      "layout_039": {
+        "red": 270,
+        "blue": 90
+      },
+      "layout_040": {
+        "red": 3,
+        "blue": 1
+      }
+    }
+  },
+  "golf_ball_analysis": {
+    "total_golf_balls": 8643,
+    "golf_balls_with_colour": 0,
+    "golf_ball_colours": {}
+  },
+  "gate_analysis": {
+    "total_gates": 4321,
+    "gates_with_colour": 0,
+    "gate_colours": {},
+    "gate_semantic_classes": {
+      "gate": 4321
+    }
+  },
+  "object_id_matching": {
+    "total_samples_in_jsonl": 4500,
+    "total_samples_in_metadata_json": 3601,
+    "matched_samples": 3601,
+    "unmatched_samples": 0,
+    "sample_matches": [
+      {
+        "sample_id": "layout_000__layout_000_view_00__light_0_haze_0",
+        "jsonl_object_ids": [
+          "drum_1",
+          "drum_2",
+          "drum_4",
+          "drum_3",
+          "gate"
+        ],
+        "meta_instance_count": 13,
+        "match": true
+      },
+      {
+        "sample_id": "layout_000__layout_000_view_00__light_0_haze_1",
+        "jsonl_object_ids": [
+          "drum_1",
+          "drum_4",
+          "gate",
+          "drum_2",
+          "drum_3"
+        ],
+        "meta_instance_count": 13,
+        "match": true
+      },
+      {
+        "sample_id": "layout_000__layout_000_view_00__light_0_haze_2",
+        "jsonl_object_ids": [
+          "gate",
+          "drum_4",
+          "drum_3",
+          "drum_1",
+          "drum_2"
+        ],
+        "meta_instance_count": 13,
+        "match": true
+      },
+      {
+        "sample_id": "layout_000__layout_000_view_00__light_1_haze_0",
+        "jsonl_object_ids": [
+          "drum_1",
+          "drum_3",
+          "drum_4",
+          "gate",
+          "drum_2"
+        ],
+        "meta_instance_count": 13,
+        "match": true
+      },
+      {
+        "sample_id": "layout_000__layout_000_view_00__light_1_haze_1",
+        "jsonl_object_ids": [
+          "drum_2",
+          "drum_4",
+          "drum_1",
+          "gate",
+          "drum_3"
+        ],
+        "meta_instance_count": 13,
+        "match": true
+      }
+    ]
+  },
+  "layout_split_mapping": {
+    "split_counts": {
+      "train": 2161,
+      "val": 720,
+      "test": 720
+    },
+    "layout_counts": {
+      "layout_000": 90,
+      "layout_001": 90,
+      "layout_002": 90,
+      "layout_003": 90,
+      "layout_004": 90,
+      "layout_005": 90,
+      "layout_006": 90,
+      "layout_007": 90,
+      "layout_008": 90,
+      "layout_009": 90,
+      "layout_010": 90,
+      "layout_011": 90,
+      "layout_012": 90,
+      "layout_013": 90,
+      "layout_014": 90,
+      "layout_015": 90,
+      "layout_016": 90,
+      "layout_017": 90,
+      "layout_018": 90,
+      "layout_019": 90,
+      "layout_020": 90,
+      "layout_021": 90,
+      "layout_022": 90,
+      "layout_023": 90,
+      "layout_024": 90,
+      "layout_025": 90,
+      "layout_026": 90,
+      "layout_027": 90,
+      "layout_028": 90,
+      "layout_029": 90,
+      "layout_030": 90,
+      "layout_031": 90,
+      "layout_032": 90,
+      "layout_033": 90,
+      "layout_034": 90,
+      "layout_035": 90,
+      "layout_036": 90,
+      "layout_037": 90,
+      "layout_038": 90,
+      "layout_039": 90,
+      "layout_040": 1
+    },
+    "total_layouts": 41,
+    "layout_split_mapping": {
+      "layout_000": "train",
+      "layout_001": "train",
+      "layout_002": "train",
+      "layout_003": "val",
+      "layout_004": "test",
+      "layout_005": "train",
+      "layout_006": "train",
+      "layout_007": "train",
+      "layout_008": "val",
+      "layout_009": "test",
+      "layout_010": "train",
+      "layout_011": "train",
+      "layout_012": "train",
+      "layout_013": "val",
+      "layout_014": "test",
+      "layout_015": "train",
+      "layout_016": "train",
+      "layout_017": "train",
+      "layout_018": "val",
+      "layout_019": "test",
+      "layout_020": "train",
+      "layout_021": "train",
+      "layout_022": "train",
+      "layout_023": "val",
+      "layout_024": "test",
+      "layout_025": "train",
+      "layout_026": "train",
+      "layout_027": "train",
+      "layout_028": "val",
+      "layout_029": "test",
+      "layout_030": "train",
+      "layout_031": "train",
+      "layout_032": "train",
+      "layout_033": "val",
+      "layout_034": "test",
+      "layout_035": "train",
+      "layout_036": "train",
+      "layout_037": "train",
+      "layout_038": "val",
+      "layout_039": "test",
+      "layout_040": "train"
+    },
+    "layout_leakage": []
+  }
+}

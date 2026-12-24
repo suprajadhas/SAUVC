@@ -1,0 +1,279 @@
+{
+  "timestamp": "2026-12-16T06:16:47Z",
+  "total_needing_annotation": 29,
+  "successful": 29,
+  "warnings": 0,
+  "failed": 0,
+  "skipped": 0,
+  "results": [
+    {
+      "filename": "layout_000__layout_000_view_00__light_0_haze_0.png",
+      "image_id": "pdz7EGPNpsWfhNp06W0G",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_000__layout_000_view_00__light_0_haze_2.png",
+      "image_id": "yEQLscYeFdhU0g1pmbtc",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_000__layout_000_view_01__light_0_haze_0.png",
+      "image_id": "7ksty5GpAWIzciP3K4bN",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_000__layout_000_view_01__light_0_haze_2.png",
+      "image_id": "tqfzZgcwy1YLvqPDy4gZ",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_000__layout_000_view_02__light_0_haze_0.png",
+      "image_id": "Wq9HZuUggvhHelHL9rjQ",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_000__layout_000_view_02__light_0_haze_2.png",
+      "image_id": "ceC4SG9zIZNknWtgoZOv",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_000__layout_000_view_03__light_0_haze_0.png",
+      "image_id": "40nuoWeZR3SwY6htJ8WM",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_000__layout_000_view_04__light_0_haze_0.png",
+      "image_id": "e4i5JJi3ow8pOAgx46Sr",
+      "status": "success",
+      "annotation_count": 1,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_000__layout_000_view_05__light_0_haze_0.png",
+      "image_id": "AeJP6x67mlCCgeEFAZSh",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_000__layout_000_view_06__light_0_haze_0.png",
+      "image_id": "2NNOAQncCN73Aik25YXr",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_000__layout_000_view_07__light_0_haze_0.png",
+      "image_id": "zWLueGv5K2DvJlkN2nNW",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_003__layout_003_view_00__light_0_haze_0.png",
+      "image_id": "o3DFCn9jKSHseL0J8K0P",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_003__layout_003_view_00__light_0_haze_2.png",
+      "image_id": "wGxBshIVhmXBxGRd81iy",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_003__layout_003_view_01__light_0_haze_0.png",
+      "image_id": "agqPQWbRYcgFY23VrNMK",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_003__layout_003_view_01__light_0_haze_2.png",
+      "image_id": "qsjs9AHI80u4gMSDW9QF",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_003__layout_003_view_02__light_0_haze_0.png",
+      "image_id": "hCInY99WuFZPPYciVADg",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_003__layout_003_view_02__light_0_haze_2.png",
+      "image_id": "QOTP6wwUBbP48Z0AazK3",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_003__layout_003_view_03__light_0_haze_0.png",
+      "image_id": "6PIBfeuZRQcd5dukhw60",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_003__layout_003_view_04__light_0_haze_0.png",
+      "image_id": "lySrR4KPpqtfPm77oind",
+      "status": "success",
+      "annotation_count": 1,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_003__layout_003_view_05__light_0_haze_0.png",
+      "image_id": "ELsVcRWScK2qLfvVzGNN",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_003__layout_003_view_06__light_0_haze_0.png",
+      "image_id": "xMsoWSfQtVF5KUv9tHNc",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_003__layout_003_view_07__light_0_haze_0.png",
+      "image_id": "H6qSWD435CVCE8x43KgU",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_004__layout_004_view_00__light_0_haze_0.png",
+      "image_id": "q9Q7Nxs1VKF09AmyOvYY",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_004__layout_004_view_01__light_0_haze_0.png",
+      "image_id": "76UtSRwWiuYZa5z23ieh",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_004__layout_004_view_02__light_0_haze_0.png",
+      "image_id": "umzamzdApVv1zOeOWrmC",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_004__layout_004_view_03__light_0_haze_0.png",
+      "image_id": "G8kTkrcSZ3NJqxJbOdSL",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_004__layout_004_view_04__light_0_haze_0.png",
+      "image_id": "yTfLa6jZbSnr2jyXzVo6",
+      "status": "success",
+      "annotation_count": 1,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_004__layout_004_view_05__light_0_haze_0.png",
+      "image_id": "63DBuVLjFR5FsRTRVBJX",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    },
+    {
+      "filename": "layout_004__layout_004_view_06__light_0_haze_0.png",
+      "image_id": "wyU3Jj2hRGBxhdvHmUdw",
+      "status": "success",
+      "annotation_count": 4,
+      "result": {
+        "success": true
+      }
+    }
+  ],
+  "failed_items": [],
+  "skipped_items": [],
+  "negative_images_in_roboflow": [
+    "layout_000__layout_000_view_08__light_0_haze_0.png",
+    "layout_000__layout_000_view_09__light_0_haze_0.png",
+    "layout_003__layout_003_view_08__light_0_haze_0.png",
+    "layout_003__layout_003_view_09__light_0_haze_0.png"
+  ]
+}

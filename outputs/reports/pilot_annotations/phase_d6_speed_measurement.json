@@ -1,0 +1,582 @@
+{
+  "timestamp": "2026-12-16T08:41:19Z",
+  "pilot_images_processed": 70,
+  "total_annotations": 353,
+  "total_download_time_s": 18.3,
+  "total_annotation_time_s": 0.1,
+  "total_pipeline_time_s": 18.4,
+  "avg_per_image_s": 0.26,
+  "avg_download_per_image_s": 0.26,
+  "avg_annotation_per_image_s": 0.0,
+  "extrapolation": {
+    "remaining_images": 4430,
+    "estimated_download_hours": 0.3,
+    "estimated_annotation_hours": 0.0,
+    "estimated_total_hours": 0.3,
+    "estimated_days_continuous": 0.0,
+    "estimated_days_8hr": 0.0,
+    "estimated_weeks_40hr": 0.0
+  },
+  "per_image_timings": [
+    {
+      "file_name": "layout_000__layout_000_view_00__light_0_haze_0.png",
+      "split": "train",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 6,
+      "negative": false
+    },
+    {
+      "file_name": "layout_000__layout_000_view_01__light_0_haze_0.png",
+      "split": "train",
+      "download_time": 0.25,
+      "annotation_time": 0.0,
+      "annotation_count": 6,
+      "negative": false
+    },
+    {
+      "file_name": "layout_000__layout_000_view_02__light_0_haze_0.png",
+      "split": "train",
+      "download_time": 0.24,
+      "annotation_time": 0.0,
+      "annotation_count": 8,
+      "negative": false
+    },
+    {
+      "file_name": "layout_000__layout_000_view_03__light_0_haze_0.png",
+      "split": "train",
+      "download_time": 0.24,
+      "annotation_time": 0.0,
+      "annotation_count": 9,
+      "negative": false
+    },
+    {
+      "file_name": "layout_000__layout_000_view_04__light_0_haze_0.png",
+      "split": "train",
+      "download_time": 0.25,
+      "annotation_time": 0.0,
+      "annotation_count": 1,
+      "negative": false
+    },
+    {
+      "file_name": "layout_000__layout_000_view_05__light_0_haze_0.png",
+      "split": "train",
+      "download_time": 0.25,
+      "annotation_time": 0.0,
+      "annotation_count": 4,
+      "negative": false
+    },
+    {
+      "file_name": "layout_000__layout_000_view_06__light_0_haze_0.png",
+      "split": "train",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 8,
+      "negative": false
+    },
+    {
+      "file_name": "layout_000__layout_000_view_07__light_0_haze_0.png",
+      "split": "train",
+      "download_time": 0.28,
+      "annotation_time": 0.0,
+      "annotation_count": 8,
+      "negative": false
+    },
+    {
+      "file_name": "layout_000__layout_000_view_08__light_0_haze_0.png",
+      "split": "train",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 0,
+      "negative": true
+    },
+    {
+      "file_name": "layout_000__layout_000_view_09__light_0_haze_0.png",
+      "split": "train",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 0,
+      "negative": true
+    },
+    {
+      "file_name": "layout_000__layout_000_view_00__light_0_haze_2.png",
+      "split": "train",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 6,
+      "negative": false
+    },
+    {
+      "file_name": "layout_000__layout_000_view_01__light_0_haze_2.png",
+      "split": "train",
+      "download_time": 0.25,
+      "annotation_time": 0.0,
+      "annotation_count": 6,
+      "negative": false
+    },
+    {
+      "file_name": "layout_000__layout_000_view_02__light_0_haze_2.png",
+      "split": "train",
+      "download_time": 0.27,
+      "annotation_time": 0.0,
+      "annotation_count": 8,
+      "negative": false
+    },
+    {
+      "file_name": "layout_003__layout_003_view_00__light_0_haze_0.png",
+      "split": "val",
+      "download_time": 0.25,
+      "annotation_time": 0.0,
+      "annotation_count": 7,
+      "negative": false
+    },
+    {
+      "file_name": "layout_003__layout_003_view_01__light_0_haze_0.png",
+      "split": "val",
+      "download_time": 0.23,
+      "annotation_time": 0.0,
+      "annotation_count": 6,
+      "negative": false
+    },
+    {
+      "file_name": "layout_003__layout_003_view_02__light_0_haze_0.png",
+      "split": "val",
+      "download_time": 0.24,
+      "annotation_time": 0.01,
+      "annotation_count": 8,
+      "negative": false
+    },
+    {
+      "file_name": "layout_003__layout_003_view_03__light_0_haze_0.png",
+      "split": "val",
+      "download_time": 0.25,
+      "annotation_time": 0.0,
+      "annotation_count": 8,
+      "negative": false
+    },
+    {
+      "file_name": "layout_003__layout_003_view_04__light_0_haze_0.png",
+      "split": "val",
+      "download_time": 0.27,
+      "annotation_time": 0.0,
+      "annotation_count": 1,
+      "negative": false
+    },
+    {
+      "file_name": "layout_003__layout_003_view_05__light_0_haze_0.png",
+      "split": "val",
+      "download_time": 0.25,
+      "annotation_time": 0.0,
+      "annotation_count": 4,
+      "negative": false
+    },
+    {
+      "file_name": "layout_003__layout_003_view_06__light_0_haze_0.png",
+      "split": "val",
+      "download_time": 0.29,
+      "annotation_time": 0.0,
+      "annotation_count": 7,
+      "negative": false
+    },
+    {
+      "file_name": "layout_003__layout_003_view_07__light_0_haze_0.png",
+      "split": "val",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 7,
+      "negative": false
+    },
+    {
+      "file_name": "layout_003__layout_003_view_08__light_0_haze_0.png",
+      "split": "val",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 0,
+      "negative": true
+    },
+    {
+      "file_name": "layout_003__layout_003_view_09__light_0_haze_0.png",
+      "split": "val",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 0,
+      "negative": true
+    },
+    {
+      "file_name": "layout_003__layout_003_view_00__light_0_haze_2.png",
+      "split": "val",
+      "download_time": 0.35,
+      "annotation_time": 0.0,
+      "annotation_count": 7,
+      "negative": false
+    },
+    {
+      "file_name": "layout_003__layout_003_view_01__light_0_haze_2.png",
+      "split": "val",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 6,
+      "negative": false
+    },
+    {
+      "file_name": "layout_003__layout_003_view_02__light_0_haze_2.png",
+      "split": "val",
+      "download_time": 0.29,
+      "annotation_time": 0.0,
+      "annotation_count": 8,
+      "negative": false
+    },
+    {
+      "file_name": "layout_004__layout_004_view_00__light_0_haze_0.png",
+      "split": "test",
+      "download_time": 0.28,
+      "annotation_time": 0.0,
+      "annotation_count": 8,
+      "negative": false
+    },
+    {
+      "file_name": "layout_004__layout_004_view_01__light_0_haze_0.png",
+      "split": "test",
+      "download_time": 0.24,
+      "annotation_time": 0.01,
+      "annotation_count": 6,
+      "negative": false
+    },
+    {
+      "file_name": "layout_004__layout_004_view_02__light_0_haze_0.png",
+      "split": "test",
+      "download_time": 0.29,
+      "annotation_time": 0.0,
+      "annotation_count": 8,
+      "negative": false
+    },
+    {
+      "file_name": "layout_004__layout_004_view_03__light_0_haze_0.png",
+      "split": "test",
+      "download_time": 0.28,
+      "annotation_time": 0.0,
+      "annotation_count": 9,
+      "negative": false
+    },
+    {
+      "file_name": "layout_004__layout_004_view_04__light_0_haze_0.png",
+      "split": "test",
+      "download_time": 0.3,
+      "annotation_time": 0.0,
+      "annotation_count": 1,
+      "negative": false
+    },
+    {
+      "file_name": "layout_004__layout_004_view_05__light_0_haze_0.png",
+      "split": "test",
+      "download_time": 0.25,
+      "annotation_time": 0.0,
+      "annotation_count": 4,
+      "negative": false
+    },
+    {
+      "file_name": "layout_004__layout_004_view_06__light_0_haze_0.png",
+      "split": "test",
+      "download_time": 0.28,
+      "annotation_time": 0.0,
+      "annotation_count": 8,
+      "negative": false
+    },
+    {
+      "file_name": "layout_004__layout_004_view_07__light_0_haze_0.png",
+      "split": "test",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 8,
+      "negative": false
+    },
+    {
+      "file_name": "layout_004__layout_004_view_08__light_0_haze_0.png",
+      "split": "test",
+      "download_time": 0.25,
+      "annotation_time": 0.0,
+      "annotation_count": 0,
+      "negative": true
+    },
+    {
+      "file_name": "layout_004__layout_004_view_09__light_0_haze_0.png",
+      "split": "test",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 0,
+      "negative": true
+    },
+    {
+      "file_name": "layout_004__layout_004_view_00__light_0_haze_2.png",
+      "split": "test",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 8,
+      "negative": false
+    },
+    {
+      "file_name": "layout_004__layout_004_view_01__light_0_haze_2.png",
+      "split": "test",
+      "download_time": 0.23,
+      "annotation_time": 0.0,
+      "annotation_count": 6,
+      "negative": false
+    },
+    {
+      "file_name": "layout_004__layout_004_view_02__light_0_haze_2.png",
+      "split": "test",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 8,
+      "negative": false
+    },
+    {
+      "file_name": "layout_010__layout_010_view_00__light_0_haze_0.png",
+      "split": "train",
+      "download_time": 0.24,
+      "annotation_time": 0.0,
+      "annotation_count": 6,
+      "negative": false
+    },
+    {
+      "file_name": "layout_010__layout_010_view_01__light_0_haze_0.png",
+      "split": "train",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 6,
+      "negative": false
+    },
+    {
+      "file_name": "layout_010__layout_010_view_02__light_0_haze_0.png",
+      "split": "train",
+      "download_time": 0.3,
+      "annotation_time": 0.0,
+      "annotation_count": 5,
+      "negative": false
+    },
+    {
+      "file_name": "layout_010__layout_010_view_03__light_0_haze_0.png",
+      "split": "train",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 7,
+      "negative": false
+    },
+    {
+      "file_name": "layout_010__layout_010_view_04__light_0_haze_0.png",
+      "split": "train",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 2,
+      "negative": false
+    },
+    {
+      "file_name": "layout_010__layout_010_view_05__light_0_haze_0.png",
+      "split": "train",
+      "download_time": 0.25,
+      "annotation_time": 0.0,
+      "annotation_count": 4,
+      "negative": false
+    },
+    {
+      "file_name": "layout_010__layout_010_view_06__light_0_haze_0.png",
+      "split": "train",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 5,
+      "negative": false
+    },
+    {
+      "file_name": "layout_010__layout_010_view_07__light_0_haze_0.png",
+      "split": "train",
+      "download_time": 0.26,
+      "annotation_time": 0.02,
+      "annotation_count": 5,
+      "negative": false
+    },
+    {
+      "file_name": "layout_010__layout_010_view_08__light_0_haze_0.png",
+      "split": "train",
+      "download_time": 0.27,
+      "annotation_time": 0.0,
+      "annotation_count": 0,
+      "negative": true
+    },
+    {
+      "file_name": "layout_010__layout_010_view_09__light_0_haze_0.png",
+      "split": "train",
+      "download_time": 0.27,
+      "annotation_time": 0.0,
+      "annotation_count": 0,
+      "negative": true
+    },
+    {
+      "file_name": "layout_010__layout_010_view_00__light_0_haze_2.png",
+      "split": "train",
+      "download_time": 0.25,
+      "annotation_time": 0.0,
+      "annotation_count": 6,
+      "negative": false
+    },
+    {
+      "file_name": "layout_010__layout_010_view_01__light_0_haze_2.png",
+      "split": "train",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 6,
+      "negative": false
+    },
+    {
+      "file_name": "layout_010__layout_010_view_02__light_0_haze_2.png",
+      "split": "train",
+      "download_time": 0.24,
+      "annotation_time": 0.0,
+      "annotation_count": 5,
+      "negative": false
+    },
+    {
+      "file_name": "layout_013__layout_013_view_00__light_0_haze_0.png",
+      "split": "val",
+      "download_time": 0.28,
+      "annotation_time": 0.0,
+      "annotation_count": 2,
+      "negative": false
+    },
+    {
+      "file_name": "layout_013__layout_013_view_01__light_0_haze_0.png",
+      "split": "val",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 2,
+      "negative": false
+    },
+    {
+      "file_name": "layout_013__layout_013_view_02__light_0_haze_0.png",
+      "split": "val",
+      "download_time": 0.27,
+      "annotation_time": 0.0,
+      "annotation_count": 4,
+      "negative": false
+    },
+    {
+      "file_name": "layout_013__layout_013_view_08__light_0_haze_0.png",
+      "split": "val",
+      "download_time": 0.24,
+      "annotation_time": 0.0,
+      "annotation_count": 0,
+      "negative": true
+    },
+    {
+      "file_name": "layout_013__layout_013_view_09__light_0_haze_0.png",
+      "split": "val",
+      "download_time": 0.25,
+      "annotation_time": 0.0,
+      "annotation_count": 0,
+      "negative": true
+    },
+    {
+      "file_name": "layout_014__layout_014_view_00__light_0_haze_0.png",
+      "split": "test",
+      "download_time": 0.28,
+      "annotation_time": 0.0,
+      "annotation_count": 8,
+      "negative": false
+    },
+    {
+      "file_name": "layout_014__layout_014_view_01__light_0_haze_0.png",
+      "split": "test",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 6,
+      "negative": false
+    },
+    {
+      "file_name": "layout_014__layout_014_view_02__light_0_haze_0.png",
+      "split": "test",
+      "download_time": 0.24,
+      "annotation_time": 0.0,
+      "annotation_count": 9,
+      "negative": false
+    },
+    {
+      "file_name": "layout_014__layout_014_view_03__light_0_haze_0.png",
+      "split": "test",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 8,
+      "negative": false
+    },
+    {
+      "file_name": "layout_014__layout_014_view_04__light_0_haze_0.png",
+      "split": "test",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 1,
+      "negative": false
+    },
+    {
+      "file_name": "layout_014__layout_014_view_05__light_0_haze_0.png",
+      "split": "test",
+      "download_time": 0.26,
+      "annotation_time": 0.01,
+      "annotation_count": 4,
+      "negative": false
+    },
+    {
+      "file_name": "layout_014__layout_014_view_06__light_0_haze_0.png",
+      "split": "test",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 8,
+      "negative": false
+    },
+    {
+      "file_name": "layout_014__layout_014_view_07__light_0_haze_0.png",
+      "split": "test",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 8,
+      "negative": false
+    },
+    {
+      "file_name": "layout_014__layout_014_view_08__light_0_haze_0.png",
+      "split": "test",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 0,
+      "negative": true
+    },
+    {
+      "file_name": "layout_014__layout_014_view_09__light_0_haze_0.png",
+      "split": "test",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 0,
+      "negative": true
+    },
+    {
+      "file_name": "layout_014__layout_014_view_00__light_0_haze_2.png",
+      "split": "test",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 8,
+      "negative": false
+    },
+    {
+      "file_name": "layout_014__layout_014_view_01__light_0_haze_2.png",
+      "split": "test",
+      "download_time": 0.28,
+      "annotation_time": 0.0,
+      "annotation_count": 6,
+      "negative": false
+    },
+    {
+      "file_name": "layout_014__layout_014_view_02__light_0_haze_2.png",
+      "split": "test",
+      "download_time": 0.26,
+      "annotation_time": 0.0,
+      "annotation_count": 9,
+      "negative": false
+    }
+  ]
+}
