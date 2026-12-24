@@ -1,0 +1,15 @@
+# SAUVC 2027 - Pilot Dataset (YOLO format)
+# Class IDs are fixed: red_ball=0, blue_ball=1, gate_left=2, gate_right=3, red_drum=4, blue_drum=5
+
+nc: 6
+names:
+  0: red_ball
+  1: blue_ball
+  2: gate_left
+  3: gate_right
+  4: red_drum
+  5: blue_drum
+
+train: images/train
+val: images/val
+test: images/test
